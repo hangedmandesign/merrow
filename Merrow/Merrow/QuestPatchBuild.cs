@@ -200,20 +200,26 @@ namespace Merrow {
 
             if (this.rndEnableSpecialBossSpells.Checked)
             {
-                var adjustAISpells = BossSpellFunctionReplacements.ReplaceAISpellInit();
-                var adjustBossAnimUpdate = BossSpellFunctionReplacements.ReplaceBossSpellAnimUpdate();
-                var adjustCombatStateMachine = BossSpellFunctionReplacements.ReplaceCombatStateMachine();
+                var func_replacements = new MapWriteOperation[]
+                {
+                    BossSpellFunctionReplacements.ReplaceAISpellInit(),
+                    BossSpellFunctionReplacements.ReplaceBossSpellAnimUpdate(),
+                    ////BossSpellFunctionReplacements.ReplaceCombatStateMachine(),
+                    BossSpellFunctionReplacements.ReplaceQueueBossSpellAnim(),
+                    BossSpellFunctionReplacements.ReplaceBrianSpellCastInit(),
 
-                var adjustBossAnimQueue = BossSpellFunctionReplacements.ReplaceQueueBossSpellAnim();
-                var adjustBrianSpellCast = BossSpellFunctionReplacements.ReplaceBrianSpellCast();
-                var customBrianSpellCastCallback = BossSpellFunctionReplacements.CustomBrianSpellCastCallback();
+                    BossSpellFunctionReplacements.CustomHelper_BrianSpellCastCallback(),
+                    BossSpellFunctionReplacements.CustomHelper_GetSpellDefinition(),
+                    BossSpellFunctionReplacements.CustomHelper_GetEnemyIndex(),
+                    BossSpellFunctionReplacements.CustomHelper_UpdateIndividualBossAnim(),
+                    BossSpellFunctionReplacements.CustomHelper_EnemySpellCallback(),
+                };
 
-                adjustAISpells.AddToPatchStrings(patchstrings);
-                adjustBossAnimUpdate.AddToPatchStrings(patchstrings);
-                adjustCombatStateMachine.AddToPatchStrings(patchstrings);
-                adjustBossAnimQueue.AddToPatchStrings(patchstrings);
-                adjustBrianSpellCast.AddToPatchStrings(patchstrings);
-                customBrianSpellCastCallback.AddToPatchStrings(patchstrings);
+                for (int k = 0; k < func_replacements.Length; k++)
+                {
+                    var operation = func_replacements[k];
+                    operation.AddToPatchStrings(patchstrings);
+                }
 
                 var opAllowBossAnimsInRandomBattles = new MapWriteOperation(0x98C0, new string[] { "318D0101" });
                 opAllowBossAnimsInRandomBattles.AddToPatchStrings(patchstrings);

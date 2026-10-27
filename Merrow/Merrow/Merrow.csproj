@@ -89,6 +89,7 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Util\MerrowPatchOperation.cs" />
+    <Compile Include="Util\BossSpellFunctionReplacements.cs" />
     <Compile Include="Util\SpellShuffleParams.cs" />
     <Compile Include="Util\StringUtil.cs" />
     <Compile Include="Util\SpellReplacement.cs" />
