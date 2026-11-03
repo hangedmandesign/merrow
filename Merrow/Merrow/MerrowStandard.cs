@@ -218,7 +218,6 @@ namespace Merrow {
             rndZoomDropdown.SelectedIndex = 0;
             rndScalingDropdown.SelectedIndex = 5;
             rndWingUnlockDropdown.SelectedIndex = 0;
-            rndPresetDropdown.SelectedIndex = 0;
             rndLostKeysDropdown.SelectedIndex = 0;
             rndStaffPaletteDropdown.SelectedIndex = 0;
             rndCloakPaletteDropdown.SelectedIndex = 0;
@@ -267,6 +266,8 @@ namespace Merrow {
             if (rndBossOrderToggle.Checked) { riskvalue *= 1.2f; } //late solvaring WILL murder you
             if (rndBossElementToggle.Checked) { riskvalue *= 0.9f; } //makes Guilty easier
             if (rndInvalidityToggle.Checked) { riskvalue *= 0.9f; } //makes every boss easier
+            if (rndBossMpToggle.Checked) { riskvalue *= 0.9f; } //makes everything easier
+            if (rndBossesLoseStatusImmunity.Checked) { riskvalue *= 0.9f; } //makes every boss easier
             if (rndMonsterExpToggle.Checked && rndEXPBoostTrackBar.Value != 0) { //makes higher difficulties easier and lower ones harder
                 if (rndMonsterStatsToggle.Checked) { riskvalue *= (1.0f + (extremity / 2)); }
                 if (difficultyscale > 1.0f) { riskvalue *= 0.9f; }
@@ -278,7 +279,7 @@ namespace Merrow {
                 if (difficultyscale < 1.0f) { riskvalue *= 0.9f; }
             }
             if (rndEncounterTrackBar.Value != 2) { //grindier, so harder to finish
-                if (rndEncounterTrackBar.Value > 2) { riskvalue *= 1.2f; }
+                if (rndEncounterTrackBar.Value > 2) { riskvalue *= 1f + (rndEncounterTrackBar.Value * 0.1f); }
             }
             if (rndEXPBoostTrackBar.Value != 4) {
                 if (rndEXPBoostTrackBar.Value == 0) { riskvalue *= 8.0f; }
@@ -291,27 +292,24 @@ namespace Merrow {
                 !rndBossOrderToggle.Checked &&
                 !rndBossElementToggle.Checked &&
                 !rndInvalidityToggle.Checked &&
+                !rndBossesLoseStatusImmunity.Checked &&
+                !rndBossMpToggle.Checked &&
                 rndEncounterTrackBar.Value == 2 &&
                 rndEXPBoostTrackBar.Value == 4) {
 
                 rndRiskLabel.Visible = false;
                 rndRiskLabelText.Visible = false;
-            }
-            if (rndMonsterScaleToggle.Checked ||
-                rndMonsterStatsToggle.Checked ||
-                rndBossOrderToggle.Checked ||
-                rndBossElementToggle.Checked ||
-                rndInvalidityToggle.Checked ||
-                rndEncounterTrackBar.Value != 2 ||
-                rndEXPBoostTrackBar.Value != 4) {
+            } else {
 
                 int redRisk = 255;
                 int greenRisk = 255;
-                if (riskvalue <= 100) {
+                if (riskvalue <= 100)
+                {
                     greenRisk = 225 - (int)(225 * (riskvalue / 50));
                     redRisk = (int)(225 * (riskvalue / 50));
                 }
-                if (riskvalue > 100) {
+                if (riskvalue > 100)
+                {
                     greenRisk = 0;
                     redRisk = 225 - (int)(225 * (riskvalue / 300));
                 }
@@ -322,27 +320,33 @@ namespace Merrow {
                 rndRiskLabel.BackColor = Color.FromArgb(redRisk, greenRisk, 0);
                 rndRiskLabelText.BackColor = Color.FromArgb(redRisk, greenRisk, 0);
 
-                if (riskvalue < 8) {
+                if (riskvalue < 8)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (BREEZE)";
                     rndRiskLabelText.Text = "Smooth and easy";
                 }
-                if (riskvalue >= 8 && riskvalue < 14) {
+                if (riskvalue >= 8 && riskvalue < 14)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (MODERATE)";
                     rndRiskLabelText.Text = "Roughly vanilla";
                 }
-                if (riskvalue >= 14 && riskvalue < 60) {
+                if (riskvalue >= 14 && riskvalue < 60)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (GALE)";
                     rndRiskLabelText.Text = "Difficult without grinding";
                 }
-                if (riskvalue >= 60 && riskvalue < 130) {
+                if (riskvalue >= 60 && riskvalue < 130)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (STORM)";
                     rndRiskLabelText.Text = "Extremely challenging and grindy";
                 }
-                if (riskvalue >= 130 && riskvalue < 300) {
+                if (riskvalue >= 130 && riskvalue < 300)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (HURRICANE)";
                     rndRiskLabelText.Text = "Possibly impossible";
                 }
-                if (riskvalue >= 300) {
+                if (riskvalue >= 300)
+                {
                     rndRiskLabel.Text = "RISK " + riskvalue.ToString("N0") + " (SUPERCELL)";
                     rndRiskLabelText.Text = "Mammon approaches";
                 }
@@ -355,21 +359,25 @@ namespace Merrow {
         //populate Quest reference
         public void PopulateReference() {
             //spell reference
-            for (int i = 2; i < 6; i++) { //set the integer columns
-                if (i != 3) { spellsDataGridView.Columns[i].ValueType = typeof(int); }
+            for (int i = 3; i < 7; i++) { //set the integer columns
+                if (i != 4) { spellsDataGridView.Columns[i].ValueType = typeof(int); }
             }
 
             for (int i = 0; i < 60; i++) {
                 spellsDataGridView.Rows.Add();
-                for (int j = 0; j < 6; j++) {
+                for (int j = 0; j < 7; j++) {
                     if (j == 0) {
-                        spellsDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 6 + j].ToUpper();
+                        spellsDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 7 + j];
+                    }
+
+                    if (j == 1) {
+                        spellsDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 7 + j].ToUpper();
                         if (i < 15) { spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.MistyRose; }
                         if (i >= 15 && i < 30) { spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Bisque; }
                         if (i >= 30 && i < 45) { spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Azure; }
                         if (i >= 45) { spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Honeydew; }
                     }
-                    if (j == 1) {
+                    if (j == 2) {
                         if (i < 15) {
                             spellsDataGridView.Rows[i].Cells[j].Value = itemImageList.Images[27];
                             spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.MistyRose;
@@ -387,11 +395,11 @@ namespace Merrow {
                             spellsDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Honeydew;
                         }
                     }
-                    if (j == 2 || j >= 4) {
-                        spellsDataGridView.Rows[i].Cells[j].Value = Convert.ToInt32(library.spelldatatable[i * 6 + j]);
+                    if (j == 3 || j >= 5) {
+                        spellsDataGridView.Rows[i].Cells[j].Value = Convert.ToInt32(library.spelldatatable[i * 7 + j]);
                     }
-                    if (j == 3) {
-                        spellsDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 6 + j];
+                    if (j == 4) {
+                        spellsDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 7 + j];
                     }
                 }
             }
@@ -475,7 +483,7 @@ namespace Merrow {
                 hintedDataGridView.Rows.Add();
                 for (int j = 0; j < 5; j++) {
                     if (j == 0) { //grab spell name
-                        hintedDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 6].ToUpper();
+                        hintedDataGridView.Rows[i].Cells[j].Value = library.spelldatatable[i * 7 + 1].ToUpper();
                         if (i < 15) { hintedDataGridView.Rows[i].Cells[j].Style.BackColor = Color.MistyRose; }
                         if (i >= 15 && i < 30) { hintedDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Bisque; }
                         if (i >= 30 && i < 45) { hintedDataGridView.Rows[i].Cells[j].Style.BackColor = Color.Azure; }
@@ -1349,6 +1357,7 @@ namespace Merrow {
 
                 rndChestToggle.Checked = true; //Shared (between both types of Lost Keys)
                 rndChestToggle.Enabled = false;
+                rndChestDropdown.Enabled = false;
                 rndWeightedChestToggle.Checked = true;
                 rndWeightedChestDropdown.Enabled = false;
                 rndWeightedChestDropdown.SelectedIndex = 1;
@@ -1357,7 +1366,11 @@ namespace Merrow {
                 rndWeightedDropsDropdown.SelectedIndex = 1;
                 rndGiftersToggle.Checked = true;
                 rndGiftersToggle.Enabled = false;
+                rndGiftersDropdown.Enabled = false;
                 rndWingsmithsToggle.Checked = false;
+                itemListView1.Enabled = false;
+                itemListView3.Enabled = false;
+
                 rndFastMonasteryToggle.Checked = true;
                 rndFastShamwoodToggle.Checked = true;
                 rndFastMammonToggle.Checked = true;
@@ -1436,7 +1449,8 @@ namespace Merrow {
                 rndWeightedDropsDropdown.SelectedIndex = 0;
                 rndGiftersToggle.Checked = false;
                 rndGiftersToggle.Enabled = true;
-                rndFastMonasteryToggle.Checked = false;
+                itemListView1.Enabled = true;
+                itemListView3.Enabled = true;
 
                 rndSpellToggle.Checked = false;
                 rndSpellNamesToggle.Checked = false;
@@ -1445,6 +1459,7 @@ namespace Merrow {
                 rndBossOrderToggle.Checked = false;
                 rndBubbleToggle.Checked = false;
 
+                rndFastMonasteryToggle.Checked = false;
                 rndFastMammonToggle.Checked = false;
                 rndIvoryWingsToggle.Checked = false;
                 rndIvoryWingsToggle.Enabled = true;
@@ -1843,9 +1858,45 @@ namespace Merrow {
             rndGiftersDropdown.SelectedIndex = 1;
         }
 
-        private void rndSpecialThemeOverride_CheckedChanged(object sender, EventArgs e)
-        {
+        private void rndSpecialThemeOverride_CheckedChanged(object sender, EventArgs e) {
             this.rndSpecialThemeOptions.Enabled = this.rndSpecialThemeOverride.Checked;
+            UpdateCode();
+        }
+
+        private void rndRiskLabelText_Click(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void rndImprovedBuffs_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void rndLongerStatusBuffs_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void rndBossMpToggle_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void rndBossesLoseStatusImmunity_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void checkBoxShuffleEnemyCompositions_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void checkBoxShuffleEnemyTables_CheckedChanged(object sender, EventArgs e) {
+            UpdateCode();
+        }
+
+        private void itemListTabs_SelectedIndexChanged(object sender, EventArgs e) {
+            if (rndFrenchVanillaToggle.Checked) {
+                if (itemListTabs.SelectedIndex == 0 || itemListTabs.SelectedIndex == 2) {
+                    
+                }
+            }
         }
     }
 }

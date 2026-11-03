@@ -25,33 +25,6 @@
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MerrowStandard));
-            System.Windows.Forms.ListViewItem listViewItem79 = new System.Windows.Forms.ListViewItem(new string[] {
-            "SL"}, 21, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 8.25F));
-            System.Windows.Forms.ListViewItem listViewItem80 = new System.Windows.Forms.ListViewItem("FB", 9);
-            System.Windows.Forms.ListViewItem listViewItem81 = new System.Windows.Forms.ListViewItem("HB", 15);
-            System.Windows.Forms.ListViewItem listViewItem82 = new System.Windows.Forms.ListViewItem("HP", 13);
-            System.Windows.Forms.ListViewItem listViewItem83 = new System.Windows.Forms.ListViewItem("DP", 5);
-            System.Windows.Forms.ListViewItem listViewItem84 = new System.Windows.Forms.ListViewItem("DD", 4);
-            System.Windows.Forms.ListViewItem listViewItem85 = new System.Windows.Forms.ListViewItem("ML", 16);
-            System.Windows.Forms.ListViewItem listViewItem86 = new System.Windows.Forms.ListViewItem("HD", 14);
-            System.Windows.Forms.ListViewItem listViewItem87 = new System.Windows.Forms.ListViewItem("SF", 19);
-            System.Windows.Forms.ListViewItem listViewItem88 = new System.Windows.Forms.ListViewItem("CB", 2);
-            System.Windows.Forms.ListViewItem listViewItem89 = new System.Windows.Forms.ListViewItem("RE", 18);
-            System.Windows.Forms.ListViewItem listViewItem90 = new System.Windows.Forms.ListViewItem("GS", 10);
-            System.Windows.Forms.ListViewItem listViewItem91 = new System.Windows.Forms.ListViewItem("SA", 20);
-            System.Windows.Forms.ListViewItem listViewItem92 = new System.Windows.Forms.ListViewItem("GA", 11);
-            System.Windows.Forms.ListViewItem listViewItem93 = new System.Windows.Forms.ListViewItem("WW", 23);
-            System.Windows.Forms.ListViewItem listViewItem94 = new System.Windows.Forms.ListViewItem("YW", 25);
-            System.Windows.Forms.ListViewItem listViewItem95 = new System.Windows.Forms.ListViewItem("BW", 1);
-            System.Windows.Forms.ListViewItem listViewItem96 = new System.Windows.Forms.ListViewItem("GW", 12);
-            System.Windows.Forms.ListViewItem listViewItem97 = new System.Windows.Forms.ListViewItem("RW", 17);
-            System.Windows.Forms.ListViewItem listViewItem98 = new System.Windows.Forms.ListViewItem("KW", 0);
-            System.Windows.Forms.ListViewItem listViewItem99 = new System.Windows.Forms.ListViewItem("EO", 6);
-            System.Windows.Forms.ListViewItem listViewItem100 = new System.Windows.Forms.ListViewItem("WJ", 24);
-            System.Windows.Forms.ListViewItem listViewItem101 = new System.Windows.Forms.ListViewItem("WL", 22);
-            System.Windows.Forms.ListViewItem listViewItem102 = new System.Windows.Forms.ListViewItem("FR", 8);
-            System.Windows.Forms.ListViewItem listViewItem103 = new System.Windows.Forms.ListViewItem("EB", 7);
-            System.Windows.Forms.ListViewItem listViewItem104 = new System.Windows.Forms.ListViewItem("DG", 3);
             System.Windows.Forms.ListViewItem listViewItem105 = new System.Windows.Forms.ListViewItem(new string[] {
             "SL"}, 21, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 8.25F));
             System.Windows.Forms.ListViewItem listViewItem106 = new System.Windows.Forms.ListViewItem("FB", 9);
@@ -133,24 +106,51 @@
             System.Windows.Forms.ListViewItem listViewItem50 = new System.Windows.Forms.ListViewItem("FR", 8);
             System.Windows.Forms.ListViewItem listViewItem51 = new System.Windows.Forms.ListViewItem("EB", 7);
             System.Windows.Forms.ListViewItem listViewItem52 = new System.Windows.Forms.ListViewItem("DG", 3);
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle127 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle128 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle129 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle130 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle131 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle134 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle132 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle133 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle135 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle138 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle136 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle137 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle139 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle142 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle140 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle141 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle143 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle144 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.ListViewItem listViewItem53 = new System.Windows.Forms.ListViewItem(new string[] {
+            "SL"}, 21, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 8.25F));
+            System.Windows.Forms.ListViewItem listViewItem54 = new System.Windows.Forms.ListViewItem("FB", 9);
+            System.Windows.Forms.ListViewItem listViewItem55 = new System.Windows.Forms.ListViewItem("HB", 15);
+            System.Windows.Forms.ListViewItem listViewItem56 = new System.Windows.Forms.ListViewItem("HP", 13);
+            System.Windows.Forms.ListViewItem listViewItem57 = new System.Windows.Forms.ListViewItem("DP", 5);
+            System.Windows.Forms.ListViewItem listViewItem58 = new System.Windows.Forms.ListViewItem("DD", 4);
+            System.Windows.Forms.ListViewItem listViewItem59 = new System.Windows.Forms.ListViewItem("ML", 16);
+            System.Windows.Forms.ListViewItem listViewItem60 = new System.Windows.Forms.ListViewItem("HD", 14);
+            System.Windows.Forms.ListViewItem listViewItem61 = new System.Windows.Forms.ListViewItem("SF", 19);
+            System.Windows.Forms.ListViewItem listViewItem62 = new System.Windows.Forms.ListViewItem("CB", 2);
+            System.Windows.Forms.ListViewItem listViewItem63 = new System.Windows.Forms.ListViewItem("RE", 18);
+            System.Windows.Forms.ListViewItem listViewItem64 = new System.Windows.Forms.ListViewItem("GS", 10);
+            System.Windows.Forms.ListViewItem listViewItem65 = new System.Windows.Forms.ListViewItem("SA", 20);
+            System.Windows.Forms.ListViewItem listViewItem66 = new System.Windows.Forms.ListViewItem("GA", 11);
+            System.Windows.Forms.ListViewItem listViewItem67 = new System.Windows.Forms.ListViewItem("WW", 23);
+            System.Windows.Forms.ListViewItem listViewItem68 = new System.Windows.Forms.ListViewItem("YW", 25);
+            System.Windows.Forms.ListViewItem listViewItem69 = new System.Windows.Forms.ListViewItem("BW", 1);
+            System.Windows.Forms.ListViewItem listViewItem70 = new System.Windows.Forms.ListViewItem("GW", 12);
+            System.Windows.Forms.ListViewItem listViewItem71 = new System.Windows.Forms.ListViewItem("RW", 17);
+            System.Windows.Forms.ListViewItem listViewItem72 = new System.Windows.Forms.ListViewItem("KW", 0);
+            System.Windows.Forms.ListViewItem listViewItem73 = new System.Windows.Forms.ListViewItem("EO", 6);
+            System.Windows.Forms.ListViewItem listViewItem74 = new System.Windows.Forms.ListViewItem("WJ", 24);
+            System.Windows.Forms.ListViewItem listViewItem75 = new System.Windows.Forms.ListViewItem("WL", 22);
+            System.Windows.Forms.ListViewItem listViewItem76 = new System.Windows.Forms.ListViewItem("FR", 8);
+            System.Windows.Forms.ListViewItem listViewItem77 = new System.Windows.Forms.ListViewItem("EB", 7);
+            System.Windows.Forms.ListViewItem listViewItem78 = new System.Windows.Forms.ListViewItem("DG", 3);
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle26 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle25 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle27 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle30 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle28 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle29 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle31 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle34 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle32 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle33 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle35 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle36 = new System.Windows.Forms.DataGridViewCellStyle();
             this.rndMaxMessageToggle = new System.Windows.Forms.CheckBox();
             this.rndRestlessToggle = new System.Windows.Forms.CheckBox();
             this.rndLevelToggle = new System.Windows.Forms.CheckBox();
@@ -168,6 +168,7 @@
             this.expSeedTextBox = new System.Windows.Forms.TextBox();
             this.tabsControl = new System.Windows.Forms.TabControl();
             this.CreditsTab = new System.Windows.Forms.TabPage();
+            this.helpLabel = new System.Windows.Forms.Label();
             this.shortcutsBox = new System.Windows.Forms.GroupBox();
             this.menuOpenShortcut = new System.Windows.Forms.Button();
             this.menuProgressiveShortcut = new System.Windows.Forms.Button();
@@ -183,9 +184,6 @@
             this.RandomizerTab = new System.Windows.Forms.TabPage();
             this.panel1 = new System.Windows.Forms.Panel();
             this.expSeedRerollButton = new System.Windows.Forms.Button();
-            this.rndPresetLabel = new System.Windows.Forms.Label();
-            this.rndPresetApplyButton = new System.Windows.Forms.Button();
-            this.rndPresetDropdown = new System.Windows.Forms.ComboBox();
             this.rndShortcodeText = new System.Windows.Forms.TextBox();
             this.rndShortcodeLabel = new System.Windows.Forms.Label();
             this.rndTabsControl = new System.Windows.Forms.TabControl();
@@ -229,7 +227,6 @@
             this.rndItemCoverPanel = new System.Windows.Forms.Panel();
             this.rndSpellBox = new System.Windows.Forms.GroupBox();
             this.rndLongerStatusBuffs = new System.Windows.Forms.CheckBox();
-            this.rndBossesLoseStatusImmunity = new System.Windows.Forms.CheckBox();
             this.rndImprovedBuffs = new System.Windows.Forms.CheckBox();
             this.rndBubbleToggle = new System.Windows.Forms.CheckBox();
             this.rndSpellOverridesToggle = new System.Windows.Forms.CheckBox();
@@ -251,8 +248,8 @@
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
             this.rndMonsterBox = new System.Windows.Forms.GroupBox();
+            this.rndBossesLoseStatusImmunity = new System.Windows.Forms.CheckBox();
             this.rndBossMpToggle = new System.Windows.Forms.CheckBox();
-            this.rndCombatExpToggle = new System.Windows.Forms.CheckBox();
             this.rndEXPBoostValue = new System.Windows.Forms.Label();
             this.rndEncounterLabel2 = new System.Windows.Forms.Label();
             this.rndEXPBoostTrackBar = new System.Windows.Forms.TrackBar();
@@ -264,15 +261,12 @@
             this.rndInvalidityToggle = new System.Windows.Forms.CheckBox();
             this.rndBossOrderToggle = new System.Windows.Forms.CheckBox();
             this.rndMonsterExpToggle = new System.Windows.Forms.CheckBox();
-            this.rndRiskBackPanel = new System.Windows.Forms.Panel();
-            this.rndRiskLabelText = new System.Windows.Forms.Label();
-            this.rndRiskLabel = new System.Windows.Forms.Label();
             this.rndScalingDropdown = new System.Windows.Forms.ComboBox();
             this.rndMonsterScaleToggle = new System.Windows.Forms.CheckBox();
             this.rndMonsterStatsToggle = new System.Windows.Forms.CheckBox();
             this.rndExtremityDropdown = new System.Windows.Forms.ComboBox();
             this.quaStatsBox = new System.Windows.Forms.GroupBox();
-            this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.rndEnemyRandoBox = new System.Windows.Forms.GroupBox();
             this.checkBoxShuffleEnemyCompositions = new System.Windows.Forms.CheckBox();
             this.checkBoxShuffleEnemyTables = new System.Windows.Forms.CheckBox();
             this.rndHitMPValue = new System.Windows.Forms.Label();
@@ -293,6 +287,10 @@
             this.rndStartHPValue = new System.Windows.Forms.Label();
             this.rndAgiTrackBar = new System.Windows.Forms.TrackBar();
             this.rndStartDefLabel = new System.Windows.Forms.Label();
+            this.rndRiskBox = new System.Windows.Forms.GroupBox();
+            this.rndRiskBackPanel = new System.Windows.Forms.Panel();
+            this.rndRiskLabelText = new System.Windows.Forms.Label();
+            this.rndRiskLabel = new System.Windows.Forms.Label();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.rndProgressionBox = new System.Windows.Forms.GroupBox();
@@ -336,6 +334,10 @@
             this.rndColourPanel4 = new System.Windows.Forms.Panel();
             this.rndColourPanel2 = new System.Windows.Forms.Panel();
             this.rndTextLightDark = new System.Windows.Forms.Label();
+            this.rndGraphicsBox = new System.Windows.Forms.GroupBox();
+            this.rndCombatExpToggle = new System.Windows.Forms.CheckBox();
+            this.rndTextImprovementsToggle = new System.Windows.Forms.CheckBox();
+            this.rndHUDLockToggle = new System.Windows.Forms.CheckBox();
             this.rndFunBox = new System.Windows.Forms.GroupBox();
             this.rndMusicShuffleToggle = new System.Windows.Forms.CheckBox();
             this.rndFlyingShuffle = new System.Windows.Forms.CheckBox();
@@ -343,9 +345,6 @@
             this.rndTextContentToggle = new System.Windows.Forms.CheckBox();
             this.rndVowelsToggle = new System.Windows.Forms.CheckBox();
             this.rndTextContentDropdown = new System.Windows.Forms.ComboBox();
-            this.rndGraphicsBox = new System.Windows.Forms.GroupBox();
-            this.rndTextImprovementsToggle = new System.Windows.Forms.CheckBox();
-            this.rndHUDLockToggle = new System.Windows.Forms.CheckBox();
             this.tabPage3 = new System.Windows.Forms.TabPage();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.crcInfoBox = new System.Windows.Forms.GroupBox();
@@ -367,6 +366,7 @@
             this.refTabControl = new System.Windows.Forms.TabControl();
             this.refSpellTab = new System.Windows.Forms.TabPage();
             this.spellsDataGridView = new System.Windows.Forms.DataGridView();
+            this.ID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewImageColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -465,7 +465,6 @@
             this.hlpHelpText = new System.Windows.Forms.RichTextBox();
             this.hlpTitleLable = new System.Windows.Forms.Label();
             this.rndToolTip = new System.Windows.Forms.ToolTip(this.components);
-            this.helpLabel = new System.Windows.Forms.Label();
             this.mainMenu1 = new System.Windows.Forms.MainMenu(this.components);
             this.menuItem1 = new System.Windows.Forms.MenuItem();
             this.menuItemHLP = new System.Windows.Forms.MenuItem();
@@ -480,6 +479,18 @@
             this.menuItemBFR = new System.Windows.Forms.MenuItem();
             this.menuItemCRT = new System.Windows.Forms.MenuItem();
             this.menuItemRLE = new System.Windows.Forms.MenuItem();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.panel7 = new System.Windows.Forms.Panel();
+            this.panel8 = new System.Windows.Forms.Panel();
+            this.panel9 = new System.Windows.Forms.Panel();
+            this.rndRulesetsLabel = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
             this.tabsControl.SuspendLayout();
             this.CreditsTab.SuspendLayout();
             this.shortcutsBox.SuspendLayout();
@@ -504,15 +515,16 @@
             this.rndMonsterBox.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.rndEXPBoostTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndEncounterTrackBar)).BeginInit();
-            this.rndRiskBackPanel.SuspendLayout();
             this.quaStatsBox.SuspendLayout();
-            this.groupBox3.SuspendLayout();
+            this.rndEnemyRandoBox.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.rndHitMPTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndMPRegainTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndMPTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndHPTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndDefTrackBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndAgiTrackBar)).BeginInit();
+            this.rndRiskBox.SuspendLayout();
+            this.rndRiskBackPanel.SuspendLayout();
             this.tabPage2.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
             this.rndProgressionBox.SuspendLayout();
@@ -521,8 +533,8 @@
             this.rndCloakViewPanel.SuspendLayout();
             this.rndStaffViewPanel.SuspendLayout();
             this.rndTextViewPanel.SuspendLayout();
-            this.rndFunBox.SuspendLayout();
             this.rndGraphicsBox.SuspendLayout();
+            this.rndFunBox.SuspendLayout();
             this.tabPage3.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.crcInfoBox.SuspendLayout();
@@ -551,6 +563,15 @@
             this.rleEncodingGroupBox.SuspendLayout();
             this.rleDecompGroupBox.SuspendLayout();
             this.HelpTab.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel4.SuspendLayout();
+            this.flowLayoutPanel1.SuspendLayout();
+            this.panel5.SuspendLayout();
+            this.panel6.SuspendLayout();
+            this.panel7.SuspendLayout();
+            this.panel8.SuspendLayout();
+            this.panel9.SuspendLayout();
             this.SuspendLayout();
             // 
             // rndMaxMessageToggle
@@ -656,18 +677,18 @@
             // 
             this.labelVersion.AutoSize = true;
             this.labelVersion.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelVersion.Location = new System.Drawing.Point(476, 55);
+            this.labelVersion.Location = new System.Drawing.Point(622, 51);
             this.labelVersion.Name = "labelVersion";
             this.labelVersion.Size = new System.Drawing.Size(73, 45);
             this.labelVersion.TabIndex = 3;
-            this.labelVersion.Text = "v50";
+            this.labelVersion.Text = "v51";
             this.labelVersion.TextAlign = System.Drawing.ContentAlignment.BottomLeft;
             // 
             // expSelectButton
             // 
             this.expSelectButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.expSelectButton.ForeColor = System.Drawing.Color.Firebrick;
-            this.expSelectButton.Location = new System.Drawing.Point(25, 151);
+            this.expSelectButton.Location = new System.Drawing.Point(40, 151);
             this.expSelectButton.Name = "expSelectButton";
             this.expSelectButton.Size = new System.Drawing.Size(110, 78);
             this.expSelectButton.TabIndex = 14;
@@ -680,7 +701,7 @@
             this.expVerboseCheckBox.Checked = true;
             this.expVerboseCheckBox.CheckState = System.Windows.Forms.CheckState.Checked;
             this.expVerboseCheckBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.expVerboseCheckBox.Location = new System.Drawing.Point(205, 171);
+            this.expVerboseCheckBox.Location = new System.Drawing.Point(252, 160);
             this.expVerboseCheckBox.Name = "expVerboseCheckBox";
             this.expVerboseCheckBox.Size = new System.Drawing.Size(150, 19);
             this.expVerboseCheckBox.TabIndex = 13;
@@ -694,7 +715,7 @@
             // 
             this.expFilenameLabel.AutoSize = true;
             this.expFilenameLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.expFilenameLabel.Location = new System.Drawing.Point(178, 143);
+            this.expFilenameLabel.Location = new System.Drawing.Point(249, 130);
             this.expFilenameLabel.Name = "expFilenameLabel";
             this.expFilenameLabel.Size = new System.Drawing.Size(63, 13);
             this.expFilenameLabel.TabIndex = 13;
@@ -716,7 +737,7 @@
             // expGenerateButton
             // 
             this.expGenerateButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.expGenerateButton.Location = new System.Drawing.Point(422, 151);
+            this.expGenerateButton.Location = new System.Drawing.Point(741, 151);
             this.expGenerateButton.Name = "expGenerateButton";
             this.expGenerateButton.Size = new System.Drawing.Size(102, 78);
             this.expGenerateButton.TabIndex = 2;
@@ -726,9 +747,9 @@
             // 
             // expFilenameTextBox
             // 
-            this.expFilenameTextBox.Location = new System.Drawing.Point(249, 139);
+            this.expFilenameTextBox.Location = new System.Drawing.Point(320, 126);
             this.expFilenameTextBox.Name = "expFilenameTextBox";
-            this.expFilenameTextBox.Size = new System.Drawing.Size(130, 20);
+            this.expFilenameTextBox.Size = new System.Drawing.Size(312, 20);
             this.expFilenameTextBox.TabIndex = 1;
             this.expFilenameTextBox.TextChanged += new System.EventHandler(this.expFilenameTextBox_TextChanged);
             // 
@@ -756,7 +777,7 @@
             this.tabsControl.Location = new System.Drawing.Point(10, -1);
             this.tabsControl.Name = "tabsControl";
             this.tabsControl.SelectedIndex = 0;
-            this.tabsControl.Size = new System.Drawing.Size(604, 590);
+            this.tabsControl.Size = new System.Drawing.Size(922, 578);
             this.tabsControl.SizeMode = System.Windows.Forms.TabSizeMode.Fixed;
             this.tabsControl.TabIndex = 7;
             this.tabsControl.SelectedIndexChanged += new System.EventHandler(this.tabsControl_SelectedIndexChanged);
@@ -764,6 +785,7 @@
             // CreditsTab
             // 
             this.CreditsTab.BackColor = System.Drawing.Color.Transparent;
+            this.CreditsTab.Controls.Add(this.helpLabel);
             this.CreditsTab.Controls.Add(this.shortcutsBox);
             this.CreditsTab.Controls.Add(this.newBox);
             this.CreditsTab.Controls.Add(this.creditsBox);
@@ -773,9 +795,21 @@
             this.CreditsTab.Location = new System.Drawing.Point(4, 5);
             this.CreditsTab.Name = "CreditsTab";
             this.CreditsTab.Padding = new System.Windows.Forms.Padding(3);
-            this.CreditsTab.Size = new System.Drawing.Size(596, 581);
+            this.CreditsTab.Size = new System.Drawing.Size(914, 569);
             this.CreditsTab.TabIndex = 0;
             this.CreditsTab.Text = "Credits";
+            // 
+            // helpLabel
+            // 
+            this.helpLabel.AutoSize = true;
+            this.helpLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
+            this.helpLabel.Location = new System.Drawing.Point(883, 5);
+            this.helpLabel.Name = "helpLabel";
+            this.helpLabel.Size = new System.Drawing.Size(25, 26);
+            this.helpLabel.TabIndex = 19;
+            this.helpLabel.Text = "?";
+            this.rndToolTip.SetToolTip(this.helpLabel, "Every function and option has a mouse-over tooltip \r\n(usually on the text label) " +
+        "that explains what it does \r\nand what all related options do.");
             // 
             // shortcutsBox
             // 
@@ -785,9 +819,9 @@
             this.shortcutsBox.Controls.Add(this.menuFrenchShortcut);
             this.shortcutsBox.Controls.Add(this.menuRandoShortcut);
             this.shortcutsBox.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.shortcutsBox.Location = new System.Drawing.Point(5, 369);
+            this.shortcutsBox.Location = new System.Drawing.Point(592, 149);
             this.shortcutsBox.Name = "shortcutsBox";
-            this.shortcutsBox.Size = new System.Drawing.Size(585, 89);
+            this.shortcutsBox.Size = new System.Drawing.Size(316, 291);
             this.shortcutsBox.TabIndex = 11;
             this.shortcutsBox.TabStop = false;
             this.shortcutsBox.Text = "SHORTCUTS";
@@ -795,11 +829,11 @@
             // menuOpenShortcut
             // 
             this.menuOpenShortcut.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuOpenShortcut.Location = new System.Drawing.Point(355, 19);
+            this.menuOpenShortcut.Location = new System.Drawing.Point(6, 183);
             this.menuOpenShortcut.Name = "menuOpenShortcut";
-            this.menuOpenShortcut.Size = new System.Drawing.Size(110, 60);
+            this.menuOpenShortcut.Size = new System.Drawing.Size(304, 48);
             this.menuOpenShortcut.TabIndex = 16;
-            this.menuOpenShortcut.Text = "OPEN WORLD\r\nRANDO";
+            this.menuOpenShortcut.Text = "OPEN WORLD\r\nRANDOMIZER\r\n";
             this.rndToolTip.SetToolTip(this.menuOpenShortcut, "OPEN WORLD RANDO:\r\nEnables French Vanilla and Lost Keys: Open World, and skips to" +
         " Export tab.\r\nKey items could be anywhere, no doors are locked.\r\n");
             this.menuOpenShortcut.UseVisualStyleBackColor = true;
@@ -808,11 +842,11 @@
             // menuProgressiveShortcut
             // 
             this.menuProgressiveShortcut.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuProgressiveShortcut.Location = new System.Drawing.Point(239, 19);
+            this.menuProgressiveShortcut.Location = new System.Drawing.Point(6, 129);
             this.menuProgressiveShortcut.Name = "menuProgressiveShortcut";
-            this.menuProgressiveShortcut.Size = new System.Drawing.Size(110, 60);
+            this.menuProgressiveShortcut.Size = new System.Drawing.Size(304, 48);
             this.menuProgressiveShortcut.TabIndex = 15;
-            this.menuProgressiveShortcut.Text = "\"LOST KEYS\" KEY ITEM\r\nRANDO";
+            this.menuProgressiveShortcut.Text = "\"LOST KEYS\" \r\nKEY ITEM RANDOMIZER\r\n";
             this.rndToolTip.SetToolTip(this.menuProgressiveShortcut, "\"LOST KEYS\" KEY ITEM RANDO:\r\nEnables French Vanilla and Lost Keys: Progressive, a" +
         "nd skips to Export tab.\r\nDistributes key items into their usual regions somewher" +
         "e.");
@@ -822,9 +856,9 @@
             // menuSpellsShortcut
             // 
             this.menuSpellsShortcut.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuSpellsShortcut.Location = new System.Drawing.Point(122, 19);
+            this.menuSpellsShortcut.Location = new System.Drawing.Point(6, 75);
             this.menuSpellsShortcut.Name = "menuSpellsShortcut";
-            this.menuSpellsShortcut.Size = new System.Drawing.Size(110, 60);
+            this.menuSpellsShortcut.Size = new System.Drawing.Size(304, 48);
             this.menuSpellsShortcut.TabIndex = 14;
             this.menuSpellsShortcut.Text = "SHUFFLED SPELLS";
             this.rndToolTip.SetToolTip(this.menuSpellsShortcut, "SHUFFLED SPELLS:\r\nEnables French Vanilla and Shuffled Spells, and skips to Export" +
@@ -836,11 +870,11 @@
             // menuFrenchShortcut
             // 
             this.menuFrenchShortcut.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuFrenchShortcut.Location = new System.Drawing.Point(6, 19);
+            this.menuFrenchShortcut.Location = new System.Drawing.Point(6, 21);
             this.menuFrenchShortcut.Name = "menuFrenchShortcut";
-            this.menuFrenchShortcut.Size = new System.Drawing.Size(110, 60);
+            this.menuFrenchShortcut.Size = new System.Drawing.Size(304, 48);
             this.menuFrenchShortcut.TabIndex = 13;
-            this.menuFrenchShortcut.Text = "QUALITY OF\r\nLIFE PATCH";
+            this.menuFrenchShortcut.Text = "QUALITY OF LIFE PATCH";
             this.rndToolTip.SetToolTip(this.menuFrenchShortcut, "\"FRENCH VANILLA\" QUALITY OF LIFE PATCH:\r\nEnables French Vanilla and skips to Expo" +
         "rt tab.\r\nA more approachable unrandomized game.");
             this.menuFrenchShortcut.UseVisualStyleBackColor = true;
@@ -849,9 +883,9 @@
             // menuRandoShortcut
             // 
             this.menuRandoShortcut.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuRandoShortcut.Location = new System.Drawing.Point(471, 19);
+            this.menuRandoShortcut.Location = new System.Drawing.Point(6, 237);
             this.menuRandoShortcut.Name = "menuRandoShortcut";
-            this.menuRandoShortcut.Size = new System.Drawing.Size(110, 60);
+            this.menuRandoShortcut.Size = new System.Drawing.Size(304, 48);
             this.menuRandoShortcut.TabIndex = 12;
             this.menuRandoShortcut.Text = "CUSTOM PATCH";
             this.rndToolTip.SetToolTip(this.menuRandoShortcut, "CUSTOM PATCH:\r\nOpens Randomizer Tab, so you can edit your own settings.");
@@ -863,9 +897,9 @@
             this.newBox.BackColor = System.Drawing.Color.Transparent;
             this.newBox.Controls.Add(this.newLabel);
             this.newBox.ForeColor = System.Drawing.Color.DarkRed;
-            this.newBox.Location = new System.Drawing.Point(5, 157);
+            this.newBox.Location = new System.Drawing.Point(5, 149);
             this.newBox.Name = "newBox";
-            this.newBox.Size = new System.Drawing.Size(585, 206);
+            this.newBox.Size = new System.Drawing.Size(581, 291);
             this.newBox.TabIndex = 11;
             this.newBox.TabStop = false;
             this.newBox.Text = "NEW IN THIS VERSION";
@@ -876,7 +910,7 @@
             this.newLabel.ForeColor = System.Drawing.Color.Maroon;
             this.newLabel.Location = new System.Drawing.Point(6, 16);
             this.newLabel.Name = "newLabel";
-            this.newLabel.Size = new System.Drawing.Size(572, 187);
+            this.newLabel.Size = new System.Drawing.Size(569, 269);
             this.newLabel.TabIndex = 0;
             this.newLabel.Text = resources.GetString("newLabel.Text");
             this.newLabel.UseMnemonic = false;
@@ -885,9 +919,9 @@
             // 
             this.creditsBox.Controls.Add(this.creditsLinkLabel);
             this.creditsBox.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.creditsBox.Location = new System.Drawing.Point(5, 464);
+            this.creditsBox.Location = new System.Drawing.Point(6, 446);
             this.creditsBox.Name = "creditsBox";
-            this.creditsBox.Size = new System.Drawing.Size(585, 88);
+            this.creditsBox.Size = new System.Drawing.Size(902, 88);
             this.creditsBox.TabIndex = 10;
             this.creditsBox.TabStop = false;
             this.creditsBox.Text = "CREDITS";
@@ -898,7 +932,7 @@
             this.creditsLinkLabel.LinkArea = new System.Windows.Forms.LinkArea(477, 41);
             this.creditsLinkLabel.Location = new System.Drawing.Point(9, 15);
             this.creditsLinkLabel.Name = "creditsLinkLabel";
-            this.creditsLinkLabel.Size = new System.Drawing.Size(569, 69);
+            this.creditsLinkLabel.Size = new System.Drawing.Size(887, 69);
             this.creditsLinkLabel.TabIndex = 7;
             this.creditsLinkLabel.Text = resources.GetString("creditsLinkLabel.Text");
             this.creditsLinkLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -910,12 +944,12 @@
             this.termsLinkLabel.ForeColor = System.Drawing.Color.DimGray;
             this.termsLinkLabel.LinkArea = new System.Windows.Forms.LinkArea(0, 0);
             this.termsLinkLabel.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.termsLinkLabel.Location = new System.Drawing.Point(6, 548);
+            this.termsLinkLabel.Location = new System.Drawing.Point(6, 537);
             this.termsLinkLabel.Name = "termsLinkLabel";
-            this.termsLinkLabel.Size = new System.Drawing.Size(584, 28);
+            this.termsLinkLabel.Size = new System.Drawing.Size(902, 28);
             this.termsLinkLabel.TabIndex = 8;
-            this.termsLinkLabel.Text = "Merrow is experimental software // heavily tested but no warranty // see Help tab" +
-    " for copyright/license/code information";
+            this.termsLinkLabel.Text = "Merrow is experimental software // heavily tested but no warranty // see Help men" +
+    "u option for copyright/license/code information";
             this.termsLinkLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.termsLinkLabel.VisitedLinkColor = System.Drawing.Color.MediumBlue;
             this.termsLinkLabel.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.terms__LinkClicked);
@@ -924,9 +958,9 @@
             // 
             this.logoBox.Image = global::Merrow.Properties.Resources.merrowbar;
             this.logoBox.InitialImage = global::Merrow.Properties.Resources.merrowbar;
-            this.logoBox.Location = new System.Drawing.Point(105, 16);
+            this.logoBox.Location = new System.Drawing.Point(259, 12);
             this.logoBox.Name = "logoBox";
-            this.logoBox.Size = new System.Drawing.Size(365, 128);
+            this.logoBox.Size = new System.Drawing.Size(357, 132);
             this.logoBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.logoBox.TabIndex = 6;
             this.logoBox.TabStop = false;
@@ -939,23 +973,20 @@
             this.RandomizerTab.Location = new System.Drawing.Point(4, 5);
             this.RandomizerTab.Name = "RandomizerTab";
             this.RandomizerTab.Padding = new System.Windows.Forms.Padding(3);
-            this.RandomizerTab.Size = new System.Drawing.Size(596, 581);
+            this.RandomizerTab.Size = new System.Drawing.Size(914, 569);
             this.RandomizerTab.TabIndex = 1;
             this.RandomizerTab.Text = "Quest 64 Randomizer";
             // 
             // panel1
             // 
             this.panel1.Controls.Add(this.expSeedRerollButton);
-            this.panel1.Controls.Add(this.rndPresetLabel);
-            this.panel1.Controls.Add(this.rndPresetApplyButton);
-            this.panel1.Controls.Add(this.rndPresetDropdown);
             this.panel1.Controls.Add(this.rndShortcodeText);
             this.panel1.Controls.Add(this.rndShortcodeLabel);
             this.panel1.Controls.Add(this.expSeedTextBox);
             this.panel1.Controls.Add(this.expSeedLabel);
-            this.panel1.Location = new System.Drawing.Point(3, 536);
+            this.panel1.Location = new System.Drawing.Point(8, 536);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(590, 34);
+            this.panel1.Size = new System.Drawing.Size(900, 34);
             this.panel1.TabIndex = 13;
             // 
             // expSeedRerollButton
@@ -969,59 +1000,12 @@
             this.expSeedRerollButton.UseVisualStyleBackColor = true;
             this.expSeedRerollButton.Click += new System.EventHandler(this.expSeedRerollButton_Click);
             // 
-            // rndPresetLabel
-            // 
-            this.rndPresetLabel.AutoSize = true;
-            this.rndPresetLabel.Enabled = false;
-            this.rndPresetLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.rndPresetLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndPresetLabel.Location = new System.Drawing.Point(314, 14);
-            this.rndPresetLabel.Name = "rndPresetLabel";
-            this.rndPresetLabel.Size = new System.Drawing.Size(53, 13);
-            this.rndPresetLabel.TabIndex = 26;
-            this.rndPresetLabel.Text = "PRESET:";
-            this.rndToolTip.SetToolTip(this.rndPresetLabel, "Select a preset set of randomizer settings.\r\nWARNING: This will overwrite all exi" +
-        "sting settings.");
-            this.rndPresetLabel.Visible = false;
-            // 
-            // rndPresetApplyButton
-            // 
-            this.rndPresetApplyButton.Enabled = false;
-            this.rndPresetApplyButton.Location = new System.Drawing.Point(520, 9);
-            this.rndPresetApplyButton.Name = "rndPresetApplyButton";
-            this.rndPresetApplyButton.Size = new System.Drawing.Size(66, 23);
-            this.rndPresetApplyButton.TabIndex = 25;
-            this.rndPresetApplyButton.Text = "APPLY";
-            this.rndPresetApplyButton.UseVisualStyleBackColor = true;
-            this.rndPresetApplyButton.Visible = false;
-            // 
-            // rndPresetDropdown
-            // 
-            this.rndPresetDropdown.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.rndPresetDropdown.Enabled = false;
-            this.rndPresetDropdown.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rndPresetDropdown.FormattingEnabled = true;
-            this.rndPresetDropdown.ItemHeight = 13;
-            this.rndPresetDropdown.Items.AddRange(new object[] {
-            "Select a Preset...",
-            "Suggested Randomizer",
-            "French Vanilla (w/ QoL)",
-            "Hardtype Randomizer",
-            "Hardtype Vanilla",
-            "Easytype Randomizer",
-            "Easytype Vanilla"});
-            this.rndPresetDropdown.Location = new System.Drawing.Point(372, 10);
-            this.rndPresetDropdown.Name = "rndPresetDropdown";
-            this.rndPresetDropdown.Size = new System.Drawing.Size(141, 21);
-            this.rndPresetDropdown.TabIndex = 15;
-            this.rndPresetDropdown.Visible = false;
-            // 
             // rndShortcodeText
             // 
-            this.rndShortcodeText.Location = new System.Drawing.Point(194, 11);
+            this.rndShortcodeText.Location = new System.Drawing.Point(233, 11);
             this.rndShortcodeText.MaxLength = 512;
             this.rndShortcodeText.Name = "rndShortcodeText";
-            this.rndShortcodeText.Size = new System.Drawing.Size(120, 20);
+            this.rndShortcodeText.Size = new System.Drawing.Size(275, 20);
             this.rndShortcodeText.TabIndex = 13;
             this.rndShortcodeText.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.rndShortcodeText.TextChanged += new System.EventHandler(this.rndShortcodeText_TextChanged);
@@ -1031,11 +1015,11 @@
             this.rndShortcodeLabel.AutoSize = true;
             this.rndShortcodeLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
             this.rndShortcodeLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndShortcodeLabel.Location = new System.Drawing.Point(150, 14);
+            this.rndShortcodeLabel.Location = new System.Drawing.Point(149, 16);
             this.rndShortcodeLabel.Name = "rndShortcodeLabel";
-            this.rndShortcodeLabel.Size = new System.Drawing.Size(40, 13);
+            this.rndShortcodeLabel.Size = new System.Drawing.Size(78, 13);
             this.rndShortcodeLabel.TabIndex = 14;
-            this.rndShortcodeLabel.Text = "CODE:";
+            this.rndShortcodeLabel.Text = "SHORTCODE:";
             this.rndToolTip.SetToolTip(this.rndShortcodeLabel, resources.GetString("rndShortcodeLabel.ToolTip"));
             // 
             // rndTabsControl
@@ -1047,7 +1031,7 @@
             this.rndTabsControl.Location = new System.Drawing.Point(8, 6);
             this.rndTabsControl.Name = "rndTabsControl";
             this.rndTabsControl.SelectedIndex = 0;
-            this.rndTabsControl.Size = new System.Drawing.Size(581, 530);
+            this.rndTabsControl.Size = new System.Drawing.Size(906, 530);
             this.rndTabsControl.TabIndex = 6;
             // 
             // tabPage0
@@ -1056,25 +1040,26 @@
             this.tabPage0.Controls.Add(this.tableLayoutPanel2);
             this.tabPage0.Location = new System.Drawing.Point(4, 22);
             this.tabPage0.Name = "tabPage0";
-            this.tabPage0.Size = new System.Drawing.Size(573, 504);
+            this.tabPage0.Size = new System.Drawing.Size(898, 504);
             this.tabPage0.TabIndex = 3;
             this.tabPage0.Text = "RULES/SPELLS/ITEMS";
             // 
             // tableLayoutPanel2
             // 
             this.tableLayoutPanel2.BackColor = System.Drawing.SystemColors.Control;
-            this.tableLayoutPanel2.ColumnCount = 2;
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel2.Controls.Add(this.rndItemsBox, 1, 0);
-            this.tableLayoutPanel2.Controls.Add(this.rndSpellBox, 0, 1);
+            this.tableLayoutPanel2.ColumnCount = 3;
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel2.Controls.Add(this.rndOverrideBox, 0, 0);
+            this.tableLayoutPanel2.Controls.Add(this.rndItemsBox, 2, 0);
+            this.tableLayoutPanel2.Controls.Add(this.rndSpellBox, 1, 0);
             this.tableLayoutPanel2.Location = new System.Drawing.Point(3, 3);
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
-            this.tableLayoutPanel2.RowCount = 1;
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 407F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(567, 498);
+            this.tableLayoutPanel2.RowCount = 2;
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(893, 498);
             this.tableLayoutPanel2.TabIndex = 15;
             // 
             // rndItemsBox
@@ -1101,10 +1086,10 @@
             this.rndItemsBox.Controls.Add(this.rndGiftersDropdown);
             this.rndItemsBox.Controls.Add(this.rndItemCoverPanel2);
             this.rndItemsBox.Controls.Add(this.rndItemCoverPanel);
-            this.rndItemsBox.Location = new System.Drawing.Point(286, 3);
+            this.rndItemsBox.Location = new System.Drawing.Point(597, 3);
             this.rndItemsBox.Name = "rndItemsBox";
             this.tableLayoutPanel2.SetRowSpan(this.rndItemsBox, 2);
-            this.rndItemsBox.Size = new System.Drawing.Size(278, 492);
+            this.rndItemsBox.Size = new System.Drawing.Size(293, 492);
             this.rndItemsBox.TabIndex = 34;
             this.rndItemsBox.TabStop = false;
             this.rndItemsBox.Text = "ITEMS";
@@ -1133,7 +1118,7 @@
             "Anywhere"});
             this.rndWingUnlockDropdown.Location = new System.Drawing.Point(120, 373);
             this.rndWingUnlockDropdown.Name = "rndWingUnlockDropdown";
-            this.rndWingUnlockDropdown.Size = new System.Drawing.Size(144, 21);
+            this.rndWingUnlockDropdown.Size = new System.Drawing.Size(167, 21);
             this.rndWingUnlockDropdown.TabIndex = 12;
             this.rndWingUnlockDropdown.SelectedIndexChanged += new System.EventHandler(this.rndWingUnlockDropdown_SelectedIndexChanged);
             // 
@@ -1186,7 +1171,7 @@
             "Double"});
             this.rndWeightedDropsDropdown.Location = new System.Drawing.Point(192, 88);
             this.rndWeightedDropsDropdown.Name = "rndWeightedDropsDropdown";
-            this.rndWeightedDropsDropdown.Size = new System.Drawing.Size(76, 21);
+            this.rndWeightedDropsDropdown.Size = new System.Drawing.Size(95, 21);
             this.rndWeightedDropsDropdown.TabIndex = 31;
             this.rndWeightedDropsDropdown.SelectedIndexChanged += new System.EventHandler(this.rndWeightedDropsDropdown_SelectedIndexChanged);
             // 
@@ -1202,7 +1187,7 @@
             "Double"});
             this.rndWeightedChestDropdown.Location = new System.Drawing.Point(192, 40);
             this.rndWeightedChestDropdown.Name = "rndWeightedChestDropdown";
-            this.rndWeightedChestDropdown.Size = new System.Drawing.Size(76, 21);
+            this.rndWeightedChestDropdown.Size = new System.Drawing.Size(95, 21);
             this.rndWeightedChestDropdown.TabIndex = 30;
             this.rndWeightedChestDropdown.SelectedIndexChanged += new System.EventHandler(this.rndWeightedChestDropdown_SelectedIndexChanged);
             // 
@@ -1282,7 +1267,7 @@
             "CUSTOM"});
             this.rndDropsDropdown.Location = new System.Drawing.Point(88, 64);
             this.rndDropsDropdown.Name = "rndDropsDropdown";
-            this.rndDropsDropdown.Size = new System.Drawing.Size(180, 21);
+            this.rndDropsDropdown.Size = new System.Drawing.Size(199, 21);
             this.rndDropsDropdown.TabIndex = 13;
             this.rndDropsDropdown.SelectedIndexChanged += new System.EventHandler(this.rndDropsDropdown_SelectedIndexChanged);
             // 
@@ -1325,9 +1310,10 @@
             this.itemListTabs.Location = new System.Drawing.Point(6, 215);
             this.itemListTabs.Name = "itemListTabs";
             this.itemListTabs.SelectedIndex = 0;
-            this.itemListTabs.Size = new System.Drawing.Size(262, 158);
+            this.itemListTabs.Size = new System.Drawing.Size(281, 158);
             this.itemListTabs.TabIndex = 21;
             this.itemListTabs.Visible = false;
+            this.itemListTabs.SelectedIndexChanged += new System.EventHandler(this.itemListTabs_SelectedIndexChanged);
             // 
             // ChestsTab
             // 
@@ -1336,7 +1322,7 @@
             this.ChestsTab.Location = new System.Drawing.Point(4, 25);
             this.ChestsTab.Name = "ChestsTab";
             this.ChestsTab.Padding = new System.Windows.Forms.Padding(3);
-            this.ChestsTab.Size = new System.Drawing.Size(254, 129);
+            this.ChestsTab.Size = new System.Drawing.Size(273, 129);
             this.ChestsTab.TabIndex = 0;
             this.ChestsTab.Text = "CHESTS";
             // 
@@ -1351,60 +1337,60 @@
             this.columnHeader1});
             this.itemListView1.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
             this.itemListView1.HideSelection = false;
-            listViewItem79.StateImageIndex = 0;
-            listViewItem80.StateImageIndex = 0;
-            listViewItem81.StateImageIndex = 0;
-            listViewItem82.StateImageIndex = 0;
-            listViewItem83.StateImageIndex = 0;
-            listViewItem84.StateImageIndex = 0;
-            listViewItem85.StateImageIndex = 0;
-            listViewItem85.ToolTipText = "Mint Leaves";
-            listViewItem86.StateImageIndex = 0;
-            listViewItem87.StateImageIndex = 0;
-            listViewItem88.StateImageIndex = 0;
-            listViewItem89.StateImageIndex = 0;
-            listViewItem90.StateImageIndex = 0;
-            listViewItem91.StateImageIndex = 0;
-            listViewItem92.StateImageIndex = 0;
-            listViewItem93.StateImageIndex = 0;
-            listViewItem94.StateImageIndex = 0;
-            listViewItem95.StateImageIndex = 0;
-            listViewItem96.StateImageIndex = 0;
-            listViewItem97.StateImageIndex = 0;
-            listViewItem98.StateImageIndex = 0;
-            listViewItem99.StateImageIndex = 0;
-            listViewItem100.StateImageIndex = 0;
-            listViewItem101.StateImageIndex = 0;
-            listViewItem102.StateImageIndex = 0;
-            listViewItem103.StateImageIndex = 0;
-            listViewItem104.StateImageIndex = 0;
+            listViewItem105.StateImageIndex = 0;
+            listViewItem106.StateImageIndex = 0;
+            listViewItem107.StateImageIndex = 0;
+            listViewItem108.StateImageIndex = 0;
+            listViewItem109.StateImageIndex = 0;
+            listViewItem110.StateImageIndex = 0;
+            listViewItem111.StateImageIndex = 0;
+            listViewItem111.ToolTipText = "Mint Leaves";
+            listViewItem112.StateImageIndex = 0;
+            listViewItem113.StateImageIndex = 0;
+            listViewItem114.StateImageIndex = 0;
+            listViewItem115.StateImageIndex = 0;
+            listViewItem116.StateImageIndex = 0;
+            listViewItem117.StateImageIndex = 0;
+            listViewItem118.StateImageIndex = 0;
+            listViewItem119.StateImageIndex = 0;
+            listViewItem120.StateImageIndex = 0;
+            listViewItem121.StateImageIndex = 0;
+            listViewItem122.StateImageIndex = 0;
+            listViewItem123.StateImageIndex = 0;
+            listViewItem124.StateImageIndex = 0;
+            listViewItem125.StateImageIndex = 0;
+            listViewItem126.StateImageIndex = 0;
+            listViewItem127.StateImageIndex = 0;
+            listViewItem128.StateImageIndex = 0;
+            listViewItem129.StateImageIndex = 0;
+            listViewItem130.StateImageIndex = 0;
             this.itemListView1.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
-            listViewItem79,
-            listViewItem80,
-            listViewItem81,
-            listViewItem82,
-            listViewItem83,
-            listViewItem84,
-            listViewItem85,
-            listViewItem86,
-            listViewItem87,
-            listViewItem88,
-            listViewItem89,
-            listViewItem90,
-            listViewItem91,
-            listViewItem92,
-            listViewItem93,
-            listViewItem94,
-            listViewItem95,
-            listViewItem96,
-            listViewItem97,
-            listViewItem98,
-            listViewItem99,
-            listViewItem100,
-            listViewItem101,
-            listViewItem102,
-            listViewItem103,
-            listViewItem104});
+            listViewItem105,
+            listViewItem106,
+            listViewItem107,
+            listViewItem108,
+            listViewItem109,
+            listViewItem110,
+            listViewItem111,
+            listViewItem112,
+            listViewItem113,
+            listViewItem114,
+            listViewItem115,
+            listViewItem116,
+            listViewItem117,
+            listViewItem118,
+            listViewItem119,
+            listViewItem120,
+            listViewItem121,
+            listViewItem122,
+            listViewItem123,
+            listViewItem124,
+            listViewItem125,
+            listViewItem126,
+            listViewItem127,
+            listViewItem128,
+            listViewItem129,
+            listViewItem130});
             this.itemListView1.LabelWrap = false;
             this.itemListView1.LargeImageList = this.itemImageList;
             this.itemListView1.Location = new System.Drawing.Point(11, 6);
@@ -1412,7 +1398,7 @@
             this.itemListView1.Scrollable = false;
             this.itemListView1.ShowGroups = false;
             this.itemListView1.ShowItemToolTips = true;
-            this.itemListView1.Size = new System.Drawing.Size(238, 138);
+            this.itemListView1.Size = new System.Drawing.Size(256, 138);
             this.itemListView1.SmallImageList = this.itemImageList;
             this.itemListView1.TabIndex = 19;
             this.itemListView1.TileSize = new System.Drawing.Size(36, 36);
@@ -1478,60 +1464,60 @@
             this.columnHeader4});
             this.itemListView2.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
             this.itemListView2.HideSelection = false;
-            listViewItem105.StateImageIndex = 0;
-            listViewItem106.StateImageIndex = 0;
-            listViewItem107.StateImageIndex = 0;
-            listViewItem108.StateImageIndex = 0;
-            listViewItem109.StateImageIndex = 0;
-            listViewItem110.StateImageIndex = 0;
-            listViewItem111.StateImageIndex = 0;
-            listViewItem111.ToolTipText = "Mint Leaves";
-            listViewItem112.StateImageIndex = 0;
-            listViewItem113.StateImageIndex = 0;
-            listViewItem114.StateImageIndex = 0;
-            listViewItem115.StateImageIndex = 0;
-            listViewItem116.StateImageIndex = 0;
-            listViewItem117.StateImageIndex = 0;
-            listViewItem118.StateImageIndex = 0;
-            listViewItem119.StateImageIndex = 0;
-            listViewItem120.StateImageIndex = 0;
-            listViewItem121.StateImageIndex = 0;
-            listViewItem122.StateImageIndex = 0;
-            listViewItem123.StateImageIndex = 0;
-            listViewItem124.StateImageIndex = 0;
-            listViewItem125.StateImageIndex = 0;
-            listViewItem126.StateImageIndex = 0;
-            listViewItem127.StateImageIndex = 0;
-            listViewItem128.StateImageIndex = 0;
-            listViewItem129.StateImageIndex = 0;
-            listViewItem130.StateImageIndex = 0;
+            listViewItem1.StateImageIndex = 0;
+            listViewItem2.StateImageIndex = 0;
+            listViewItem3.StateImageIndex = 0;
+            listViewItem4.StateImageIndex = 0;
+            listViewItem5.StateImageIndex = 0;
+            listViewItem6.StateImageIndex = 0;
+            listViewItem7.StateImageIndex = 0;
+            listViewItem7.ToolTipText = "Mint Leaves";
+            listViewItem8.StateImageIndex = 0;
+            listViewItem9.StateImageIndex = 0;
+            listViewItem10.StateImageIndex = 0;
+            listViewItem11.StateImageIndex = 0;
+            listViewItem12.StateImageIndex = 0;
+            listViewItem13.StateImageIndex = 0;
+            listViewItem14.StateImageIndex = 0;
+            listViewItem15.StateImageIndex = 0;
+            listViewItem16.StateImageIndex = 0;
+            listViewItem17.StateImageIndex = 0;
+            listViewItem18.StateImageIndex = 0;
+            listViewItem19.StateImageIndex = 0;
+            listViewItem20.StateImageIndex = 0;
+            listViewItem21.StateImageIndex = 0;
+            listViewItem22.StateImageIndex = 0;
+            listViewItem23.StateImageIndex = 0;
+            listViewItem24.StateImageIndex = 0;
+            listViewItem25.StateImageIndex = 0;
+            listViewItem26.StateImageIndex = 0;
             this.itemListView2.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
-            listViewItem105,
-            listViewItem106,
-            listViewItem107,
-            listViewItem108,
-            listViewItem109,
-            listViewItem110,
-            listViewItem111,
-            listViewItem112,
-            listViewItem113,
-            listViewItem114,
-            listViewItem115,
-            listViewItem116,
-            listViewItem117,
-            listViewItem118,
-            listViewItem119,
-            listViewItem120,
-            listViewItem121,
-            listViewItem122,
-            listViewItem123,
-            listViewItem124,
-            listViewItem125,
-            listViewItem126,
-            listViewItem127,
-            listViewItem128,
-            listViewItem129,
-            listViewItem130});
+            listViewItem1,
+            listViewItem2,
+            listViewItem3,
+            listViewItem4,
+            listViewItem5,
+            listViewItem6,
+            listViewItem7,
+            listViewItem8,
+            listViewItem9,
+            listViewItem10,
+            listViewItem11,
+            listViewItem12,
+            listViewItem13,
+            listViewItem14,
+            listViewItem15,
+            listViewItem16,
+            listViewItem17,
+            listViewItem18,
+            listViewItem19,
+            listViewItem20,
+            listViewItem21,
+            listViewItem22,
+            listViewItem23,
+            listViewItem24,
+            listViewItem25,
+            listViewItem26});
             this.itemListView2.LabelWrap = false;
             this.itemListView2.LargeImageList = this.itemImageList;
             this.itemListView2.Location = new System.Drawing.Point(11, 6);
@@ -1568,60 +1554,60 @@
             this.columnHeader2});
             this.itemListView3.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
             this.itemListView3.HideSelection = false;
-            listViewItem1.StateImageIndex = 0;
-            listViewItem2.StateImageIndex = 0;
-            listViewItem3.StateImageIndex = 0;
-            listViewItem4.StateImageIndex = 0;
-            listViewItem5.StateImageIndex = 0;
-            listViewItem6.StateImageIndex = 0;
-            listViewItem7.StateImageIndex = 0;
-            listViewItem7.ToolTipText = "Mint Leaves";
-            listViewItem8.StateImageIndex = 0;
-            listViewItem9.StateImageIndex = 0;
-            listViewItem10.StateImageIndex = 0;
-            listViewItem11.StateImageIndex = 0;
-            listViewItem12.StateImageIndex = 0;
-            listViewItem13.StateImageIndex = 0;
-            listViewItem14.StateImageIndex = 0;
-            listViewItem15.StateImageIndex = 0;
-            listViewItem16.StateImageIndex = 0;
-            listViewItem17.StateImageIndex = 0;
-            listViewItem18.StateImageIndex = 0;
-            listViewItem19.StateImageIndex = 0;
-            listViewItem20.StateImageIndex = 0;
-            listViewItem21.StateImageIndex = 0;
-            listViewItem22.StateImageIndex = 0;
-            listViewItem23.StateImageIndex = 0;
-            listViewItem24.StateImageIndex = 0;
-            listViewItem25.StateImageIndex = 0;
-            listViewItem26.StateImageIndex = 0;
+            listViewItem27.StateImageIndex = 0;
+            listViewItem28.StateImageIndex = 0;
+            listViewItem29.StateImageIndex = 0;
+            listViewItem30.StateImageIndex = 0;
+            listViewItem31.StateImageIndex = 0;
+            listViewItem32.StateImageIndex = 0;
+            listViewItem33.StateImageIndex = 0;
+            listViewItem33.ToolTipText = "Mint Leaves";
+            listViewItem34.StateImageIndex = 0;
+            listViewItem35.StateImageIndex = 0;
+            listViewItem36.StateImageIndex = 0;
+            listViewItem37.StateImageIndex = 0;
+            listViewItem38.StateImageIndex = 0;
+            listViewItem39.StateImageIndex = 0;
+            listViewItem40.StateImageIndex = 0;
+            listViewItem41.StateImageIndex = 0;
+            listViewItem42.StateImageIndex = 0;
+            listViewItem43.StateImageIndex = 0;
+            listViewItem44.StateImageIndex = 0;
+            listViewItem45.StateImageIndex = 0;
+            listViewItem46.StateImageIndex = 0;
+            listViewItem47.StateImageIndex = 0;
+            listViewItem48.StateImageIndex = 0;
+            listViewItem49.StateImageIndex = 0;
+            listViewItem50.StateImageIndex = 0;
+            listViewItem51.StateImageIndex = 0;
+            listViewItem52.StateImageIndex = 0;
             this.itemListView3.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
-            listViewItem1,
-            listViewItem2,
-            listViewItem3,
-            listViewItem4,
-            listViewItem5,
-            listViewItem6,
-            listViewItem7,
-            listViewItem8,
-            listViewItem9,
-            listViewItem10,
-            listViewItem11,
-            listViewItem12,
-            listViewItem13,
-            listViewItem14,
-            listViewItem15,
-            listViewItem16,
-            listViewItem17,
-            listViewItem18,
-            listViewItem19,
-            listViewItem20,
-            listViewItem21,
-            listViewItem22,
-            listViewItem23,
-            listViewItem24,
-            listViewItem25,
-            listViewItem26});
+            listViewItem27,
+            listViewItem28,
+            listViewItem29,
+            listViewItem30,
+            listViewItem31,
+            listViewItem32,
+            listViewItem33,
+            listViewItem34,
+            listViewItem35,
+            listViewItem36,
+            listViewItem37,
+            listViewItem38,
+            listViewItem39,
+            listViewItem40,
+            listViewItem41,
+            listViewItem42,
+            listViewItem43,
+            listViewItem44,
+            listViewItem45,
+            listViewItem46,
+            listViewItem47,
+            listViewItem48,
+            listViewItem49,
+            listViewItem50,
+            listViewItem51,
+            listViewItem52});
             this.itemListView3.LabelWrap = false;
             this.itemListView3.LargeImageList = this.itemImageList;
             this.itemListView3.Location = new System.Drawing.Point(11, 6);
@@ -1659,60 +1645,60 @@
             this.itemListView4.ForeColor = System.Drawing.SystemColors.WindowText;
             this.itemListView4.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
             this.itemListView4.HideSelection = false;
-            listViewItem27.StateImageIndex = 0;
-            listViewItem28.StateImageIndex = 0;
-            listViewItem29.StateImageIndex = 0;
-            listViewItem30.StateImageIndex = 0;
-            listViewItem31.StateImageIndex = 0;
-            listViewItem32.StateImageIndex = 0;
-            listViewItem33.StateImageIndex = 0;
-            listViewItem33.ToolTipText = "Mint Leaves";
-            listViewItem34.StateImageIndex = 0;
-            listViewItem35.StateImageIndex = 0;
-            listViewItem36.StateImageIndex = 0;
-            listViewItem37.StateImageIndex = 0;
-            listViewItem38.StateImageIndex = 0;
-            listViewItem39.StateImageIndex = 0;
-            listViewItem40.StateImageIndex = 0;
-            listViewItem41.StateImageIndex = 0;
-            listViewItem42.StateImageIndex = 0;
-            listViewItem43.StateImageIndex = 0;
-            listViewItem44.StateImageIndex = 0;
-            listViewItem45.StateImageIndex = 0;
-            listViewItem46.StateImageIndex = 0;
-            listViewItem47.StateImageIndex = 0;
-            listViewItem48.StateImageIndex = 0;
-            listViewItem49.StateImageIndex = 0;
-            listViewItem50.StateImageIndex = 0;
-            listViewItem51.StateImageIndex = 0;
-            listViewItem52.StateImageIndex = 0;
+            listViewItem53.StateImageIndex = 0;
+            listViewItem54.StateImageIndex = 0;
+            listViewItem55.StateImageIndex = 0;
+            listViewItem56.StateImageIndex = 0;
+            listViewItem57.StateImageIndex = 0;
+            listViewItem58.StateImageIndex = 0;
+            listViewItem59.StateImageIndex = 0;
+            listViewItem59.ToolTipText = "Mint Leaves";
+            listViewItem60.StateImageIndex = 0;
+            listViewItem61.StateImageIndex = 0;
+            listViewItem62.StateImageIndex = 0;
+            listViewItem63.StateImageIndex = 0;
+            listViewItem64.StateImageIndex = 0;
+            listViewItem65.StateImageIndex = 0;
+            listViewItem66.StateImageIndex = 0;
+            listViewItem67.StateImageIndex = 0;
+            listViewItem68.StateImageIndex = 0;
+            listViewItem69.StateImageIndex = 0;
+            listViewItem70.StateImageIndex = 0;
+            listViewItem71.StateImageIndex = 0;
+            listViewItem72.StateImageIndex = 0;
+            listViewItem73.StateImageIndex = 0;
+            listViewItem74.StateImageIndex = 0;
+            listViewItem75.StateImageIndex = 0;
+            listViewItem76.StateImageIndex = 0;
+            listViewItem77.StateImageIndex = 0;
+            listViewItem78.StateImageIndex = 0;
             this.itemListView4.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
-            listViewItem27,
-            listViewItem28,
-            listViewItem29,
-            listViewItem30,
-            listViewItem31,
-            listViewItem32,
-            listViewItem33,
-            listViewItem34,
-            listViewItem35,
-            listViewItem36,
-            listViewItem37,
-            listViewItem38,
-            listViewItem39,
-            listViewItem40,
-            listViewItem41,
-            listViewItem42,
-            listViewItem43,
-            listViewItem44,
-            listViewItem45,
-            listViewItem46,
-            listViewItem47,
-            listViewItem48,
-            listViewItem49,
-            listViewItem50,
-            listViewItem51,
-            listViewItem52});
+            listViewItem53,
+            listViewItem54,
+            listViewItem55,
+            listViewItem56,
+            listViewItem57,
+            listViewItem58,
+            listViewItem59,
+            listViewItem60,
+            listViewItem61,
+            listViewItem62,
+            listViewItem63,
+            listViewItem64,
+            listViewItem65,
+            listViewItem66,
+            listViewItem67,
+            listViewItem68,
+            listViewItem69,
+            listViewItem70,
+            listViewItem71,
+            listViewItem72,
+            listViewItem73,
+            listViewItem74,
+            listViewItem75,
+            listViewItem76,
+            listViewItem77,
+            listViewItem78});
             this.itemListView4.LabelWrap = false;
             this.itemListView4.LargeImageList = this.itemImageList;
             this.itemListView4.Location = new System.Drawing.Point(11, 6);
@@ -1745,7 +1731,7 @@
             "CUSTOM"});
             this.rndChestDropdown.Location = new System.Drawing.Point(88, 16);
             this.rndChestDropdown.Name = "rndChestDropdown";
-            this.rndChestDropdown.Size = new System.Drawing.Size(180, 21);
+            this.rndChestDropdown.Size = new System.Drawing.Size(199, 21);
             this.rndChestDropdown.TabIndex = 7;
             this.rndChestDropdown.SelectedIndexChanged += new System.EventHandler(this.rndChestDropdown_SelectedIndexChanged);
             // 
@@ -1766,7 +1752,7 @@
             "CUSTOM"});
             this.rndWingsmithsDropdown.Location = new System.Drawing.Point(88, 184);
             this.rndWingsmithsDropdown.Name = "rndWingsmithsDropdown";
-            this.rndWingsmithsDropdown.Size = new System.Drawing.Size(180, 21);
+            this.rndWingsmithsDropdown.Size = new System.Drawing.Size(199, 21);
             this.rndWingsmithsDropdown.TabIndex = 13;
             this.rndWingsmithsDropdown.SelectedIndexChanged += new System.EventHandler(this.rndWingsmithsDropdown_SelectedIndexChanged);
             // 
@@ -1810,7 +1796,7 @@
             "CUSTOM"});
             this.rndGiftersDropdown.Location = new System.Drawing.Point(88, 136);
             this.rndGiftersDropdown.Name = "rndGiftersDropdown";
-            this.rndGiftersDropdown.Size = new System.Drawing.Size(180, 21);
+            this.rndGiftersDropdown.Size = new System.Drawing.Size(199, 21);
             this.rndGiftersDropdown.TabIndex = 35;
             this.rndGiftersDropdown.SelectedIndexChanged += new System.EventHandler(this.rndGiftersDropdown_SelectedIndexChanged);
             // 
@@ -1837,7 +1823,6 @@
             // rndSpellBox
             // 
             this.rndSpellBox.Controls.Add(this.rndLongerStatusBuffs);
-            this.rndSpellBox.Controls.Add(this.rndBossesLoseStatusImmunity);
             this.rndSpellBox.Controls.Add(this.rndImprovedBuffs);
             this.rndSpellBox.Controls.Add(this.rndBubbleToggle);
             this.rndSpellBox.Controls.Add(this.rndSpellOverridesToggle);
@@ -1855,9 +1840,10 @@
             this.rndSpellBox.Controls.Add(this.rndSpellNamesToggle);
             this.rndSpellBox.Controls.Add(this.rndSpellNamesDropdown);
             this.rndSpellBox.Controls.Add(this.rndSpellDropdown);
-            this.rndSpellBox.Location = new System.Drawing.Point(3, 94);
+            this.rndSpellBox.Location = new System.Drawing.Point(300, 3);
             this.rndSpellBox.Name = "rndSpellBox";
-            this.rndSpellBox.Size = new System.Drawing.Size(277, 401);
+            this.tableLayoutPanel2.SetRowSpan(this.rndSpellBox, 2);
+            this.rndSpellBox.Size = new System.Drawing.Size(291, 488);
             this.rndSpellBox.TabIndex = 26;
             this.rndSpellBox.TabStop = false;
             this.rndSpellBox.Text = "SPELLS";
@@ -1866,38 +1852,27 @@
             // 
             this.rndLongerStatusBuffs.AutoSize = true;
             this.rndLongerStatusBuffs.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndLongerStatusBuffs.Location = new System.Drawing.Point(6, 352);
+            this.rndLongerStatusBuffs.Location = new System.Drawing.Point(6, 333);
             this.rndLongerStatusBuffs.Name = "rndLongerStatusBuffs";
             this.rndLongerStatusBuffs.Size = new System.Drawing.Size(162, 17);
             this.rndLongerStatusBuffs.TabIndex = 33;
             this.rndLongerStatusBuffs.Text = "Longer status buffs / debuffs";
             this.rndToolTip.SetToolTip(this.rndLongerStatusBuffs, "If enabled, status buffs like Evade and Power Staff can last much longer.");
             this.rndLongerStatusBuffs.UseVisualStyleBackColor = true;
-            // 
-            // rndBossesLoseStatusImmunity
-            // 
-            this.rndBossesLoseStatusImmunity.AutoSize = true;
-            this.rndBossesLoseStatusImmunity.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndBossesLoseStatusImmunity.Location = new System.Drawing.Point(6, 329);
-            this.rndBossesLoseStatusImmunity.Name = "rndBossesLoseStatusImmunity";
-            this.rndBossesLoseStatusImmunity.Size = new System.Drawing.Size(159, 17);
-            this.rndBossesLoseStatusImmunity.TabIndex = 32;
-            this.rndBossesLoseStatusImmunity.Text = "Bosses lose status immunity.";
-            this.rndToolTip.SetToolTip(this.rndBossesLoseStatusImmunity, "If enabled, Bosses are susceptible to dangerous status effects like Silence and F" +
-        "reeze.");
-            this.rndBossesLoseStatusImmunity.UseVisualStyleBackColor = true;
+            this.rndLongerStatusBuffs.CheckedChanged += new System.EventHandler(this.rndLongerStatusBuffs_CheckedChanged);
             // 
             // rndImprovedBuffs
             // 
             this.rndImprovedBuffs.AutoSize = true;
             this.rndImprovedBuffs.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndImprovedBuffs.Location = new System.Drawing.Point(6, 306);
+            this.rndImprovedBuffs.Location = new System.Drawing.Point(6, 309);
             this.rndImprovedBuffs.Name = "rndImprovedBuffs";
             this.rndImprovedBuffs.Size = new System.Drawing.Size(169, 17);
             this.rndImprovedBuffs.TabIndex = 31;
             this.rndImprovedBuffs.Text = "Improved Evade + Spirit Armor";
             this.rndToolTip.SetToolTip(this.rndImprovedBuffs, "If enabled, Spirit Armor and Evade also apply a flat increase and last longer.");
             this.rndImprovedBuffs.UseVisualStyleBackColor = true;
+            this.rndImprovedBuffs.CheckedChanged += new System.EventHandler(this.rndImprovedBuffs_CheckedChanged);
             // 
             // rndBubbleToggle
             // 
@@ -2094,12 +2069,15 @@
             // 
             // rndOverrideBox
             // 
+            this.rndOverrideBox.Controls.Add(this.label2);
+            this.rndOverrideBox.Controls.Add(this.label1);
+            this.rndOverrideBox.Controls.Add(this.rndRulesetsLabel);
             this.rndOverrideBox.Controls.Add(this.rndFrenchVanillaToggle);
             this.rndOverrideBox.Controls.Add(this.rndLostKeysDropdown);
             this.rndOverrideBox.Controls.Add(this.rndLostKeysToggle);
             this.rndOverrideBox.Location = new System.Drawing.Point(3, 3);
             this.rndOverrideBox.Name = "rndOverrideBox";
-            this.rndOverrideBox.Size = new System.Drawing.Size(276, 85);
+            this.rndOverrideBox.Size = new System.Drawing.Size(291, 243);
             this.rndOverrideBox.TabIndex = 27;
             this.rndOverrideBox.TabStop = false;
             this.rndOverrideBox.Text = "RULESETS";
@@ -2108,7 +2086,7 @@
             // 
             this.rndFrenchVanillaToggle.AutoSize = true;
             this.rndFrenchVanillaToggle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rndFrenchVanillaToggle.Location = new System.Drawing.Point(23, 20);
+            this.rndFrenchVanillaToggle.Location = new System.Drawing.Point(6, 92);
             this.rndFrenchVanillaToggle.Name = "rndFrenchVanillaToggle";
             this.rndFrenchVanillaToggle.Size = new System.Drawing.Size(166, 24);
             this.rndFrenchVanillaToggle.TabIndex = 34;
@@ -2125,10 +2103,10 @@
             this.rndLostKeysDropdown.Items.AddRange(new object[] {
             "PROGRESSIVE",
             "OPEN WORLD"});
-            this.rndLostKeysDropdown.Location = new System.Drawing.Point(143, 51);
+            this.rndLostKeysDropdown.Location = new System.Drawing.Point(126, 157);
             this.rndLostKeysDropdown.MaxDropDownItems = 2;
             this.rndLostKeysDropdown.Name = "rndLostKeysDropdown";
-            this.rndLostKeysDropdown.Size = new System.Drawing.Size(105, 21);
+            this.rndLostKeysDropdown.Size = new System.Drawing.Size(142, 21);
             this.rndLostKeysDropdown.TabIndex = 33;
             this.rndLostKeysDropdown.SelectedIndexChanged += new System.EventHandler(this.rndLostKeysDropdown_SelectedIndexChanged);
             // 
@@ -2136,7 +2114,7 @@
             // 
             this.rndLostKeysToggle.AutoSize = true;
             this.rndLostKeysToggle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rndLostKeysToggle.Location = new System.Drawing.Point(23, 51);
+            this.rndLostKeysToggle.Location = new System.Drawing.Point(6, 157);
             this.rndLostKeysToggle.Name = "rndLostKeysToggle";
             this.rndLostKeysToggle.Size = new System.Drawing.Size(116, 24);
             this.rndLostKeysToggle.TabIndex = 32;
@@ -2152,41 +2130,38 @@
             this.tabPage1.Location = new System.Drawing.Point(4, 22);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(573, 504);
+            this.tabPage1.Size = new System.Drawing.Size(898, 504);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "MONSTERS/STATS";
             // 
             // tableLayoutPanel3
             // 
-            this.tableLayoutPanel3.ColumnCount = 2;
-            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel3.ColumnCount = 3;
+            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel3.Controls.Add(this.rndMonsterBox, 0, 0);
             this.tableLayoutPanel3.Controls.Add(this.quaStatsBox, 1, 0);
+            this.tableLayoutPanel3.Controls.Add(this.rndRiskBox, 2, 1);
             this.tableLayoutPanel3.Location = new System.Drawing.Point(3, 3);
             this.tableLayoutPanel3.Name = "tableLayoutPanel3";
             this.tableLayoutPanel3.RowCount = 2;
-            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 73.59667F));
-            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 26.40333F));
-            this.tableLayoutPanel3.Size = new System.Drawing.Size(567, 498);
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel3.Size = new System.Drawing.Size(889, 498);
             this.tableLayoutPanel3.TabIndex = 27;
             // 
             // rndMonsterBox
             // 
+            this.rndMonsterBox.Controls.Add(this.rndEnemyRandoBox);
+            this.rndMonsterBox.Controls.Add(this.panel3);
+            this.rndMonsterBox.Controls.Add(this.panel2);
+            this.rndMonsterBox.Controls.Add(this.rndBossesLoseStatusImmunity);
             this.rndMonsterBox.Controls.Add(this.rndBossMpToggle);
-            this.rndMonsterBox.Controls.Add(this.rndCombatExpToggle);
-            this.rndMonsterBox.Controls.Add(this.rndEXPBoostValue);
-            this.rndMonsterBox.Controls.Add(this.rndEncounterLabel2);
-            this.rndMonsterBox.Controls.Add(this.rndEXPBoostTrackBar);
-            this.rndMonsterBox.Controls.Add(this.rndEXPBoostLabel);
-            this.rndMonsterBox.Controls.Add(this.rndEncounterTrackBar);
-            this.rndMonsterBox.Controls.Add(this.rndEncounterValue);
-            this.rndMonsterBox.Controls.Add(this.rndEncounterLabel);
             this.rndMonsterBox.Controls.Add(this.rndBossElementToggle);
             this.rndMonsterBox.Controls.Add(this.rndInvalidityToggle);
             this.rndMonsterBox.Controls.Add(this.rndBossOrderToggle);
             this.rndMonsterBox.Controls.Add(this.rndMonsterExpToggle);
-            this.rndMonsterBox.Controls.Add(this.rndRiskBackPanel);
             this.rndMonsterBox.Controls.Add(this.rndScalingDropdown);
             this.rndMonsterBox.Controls.Add(this.rndMonsterScaleToggle);
             this.rndMonsterBox.Controls.Add(this.rndMonsterStatsToggle);
@@ -2194,47 +2169,46 @@
             this.rndMonsterBox.Location = new System.Drawing.Point(3, 3);
             this.rndMonsterBox.Name = "rndMonsterBox";
             this.tableLayoutPanel3.SetRowSpan(this.rndMonsterBox, 2);
-            this.rndMonsterBox.Size = new System.Drawing.Size(277, 492);
+            this.rndMonsterBox.Size = new System.Drawing.Size(290, 492);
             this.rndMonsterBox.TabIndex = 26;
             this.rndMonsterBox.TabStop = false;
             this.rndMonsterBox.Text = "MONSTERS";
+            // 
+            // rndBossesLoseStatusImmunity
+            // 
+            this.rndBossesLoseStatusImmunity.AutoSize = true;
+            this.rndBossesLoseStatusImmunity.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.rndBossesLoseStatusImmunity.Location = new System.Drawing.Point(6, 185);
+            this.rndBossesLoseStatusImmunity.Name = "rndBossesLoseStatusImmunity";
+            this.rndBossesLoseStatusImmunity.Size = new System.Drawing.Size(156, 17);
+            this.rndBossesLoseStatusImmunity.TabIndex = 50;
+            this.rndBossesLoseStatusImmunity.Text = "Bosses lose status immunity";
+            this.rndToolTip.SetToolTip(this.rndBossesLoseStatusImmunity, "If enabled, Bosses are susceptible to dangerous status effects like Silence and F" +
+        "reeze.");
+            this.rndBossesLoseStatusImmunity.UseVisualStyleBackColor = true;
+            this.rndBossesLoseStatusImmunity.CheckedChanged += new System.EventHandler(this.rndBossesLoseStatusImmunity_CheckedChanged);
             // 
             // rndBossMpToggle
             // 
             this.rndBossMpToggle.AutoSize = true;
             this.rndBossMpToggle.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndBossMpToggle.Location = new System.Drawing.Point(10, 319);
+            this.rndBossMpToggle.Location = new System.Drawing.Point(6, 162);
             this.rndBossMpToggle.Name = "rndBossMpToggle";
-            this.rndBossMpToggle.Size = new System.Drawing.Size(144, 17);
+            this.rndBossMpToggle.Size = new System.Drawing.Size(133, 17);
             this.rndBossMpToggle.TabIndex = 49;
-            this.rndBossMpToggle.Text = "NEW: Bosses Award MP";
+            this.rndBossMpToggle.Text = "Bosses also award MP\r\n";
             this.rndBossMpToggle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.rndToolTip.SetToolTip(this.rndBossMpToggle, "Changes the Pause menu Combat experience display value.\r\nInstead of displaying a " +
         "percentage of progress to next level, \r\nit will display an exact number of requi" +
         "red experience points.");
             this.rndBossMpToggle.UseVisualStyleBackColor = true;
-            // 
-            // rndCombatExpToggle
-            // 
-            this.rndCombatExpToggle.AutoSize = true;
-            this.rndCombatExpToggle.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndCombatExpToggle.Location = new System.Drawing.Point(10, 291);
-            this.rndCombatExpToggle.Name = "rndCombatExpToggle";
-            this.rndCombatExpToggle.Size = new System.Drawing.Size(166, 17);
-            this.rndCombatExpToggle.TabIndex = 45;
-            this.rndCombatExpToggle.Text = "Numerical combat experience";
-            this.rndCombatExpToggle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.rndToolTip.SetToolTip(this.rndCombatExpToggle, "Changes the Pause menu Combat experience display value.\r\nInstead of displaying a " +
-        "percentage of progress to next level, \r\nit will display an exact number of requi" +
-        "red experience points.");
-            this.rndCombatExpToggle.UseVisualStyleBackColor = true;
-            this.rndCombatExpToggle.CheckedChanged += new System.EventHandler(this.rndCombatExpToggle_CheckedChanged);
+            this.rndBossMpToggle.CheckedChanged += new System.EventHandler(this.rndBossMpToggle_CheckedChanged);
             // 
             // rndEXPBoostValue
             // 
             this.rndEXPBoostValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndEXPBoostValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndEXPBoostValue.Location = new System.Drawing.Point(28, 240);
+            this.rndEXPBoostValue.Location = new System.Drawing.Point(27, 19);
             this.rndEXPBoostValue.Name = "rndEXPBoostValue";
             this.rndEXPBoostValue.Size = new System.Drawing.Size(58, 27);
             this.rndEXPBoostValue.TabIndex = 48;
@@ -2245,7 +2219,7 @@
             // 
             this.rndEncounterLabel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
             this.rndEncounterLabel2.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndEncounterLabel2.Location = new System.Drawing.Point(115, 198);
+            this.rndEncounterLabel2.Location = new System.Drawing.Point(114, 35);
             this.rndEncounterLabel2.Name = "rndEncounterLabel2";
             this.rndEncounterLabel2.Size = new System.Drawing.Size(145, 17);
             this.rndEncounterLabel2.TabIndex = 39;
@@ -2255,7 +2229,7 @@
             // rndEXPBoostTrackBar
             // 
             this.rndEXPBoostTrackBar.LargeChange = 2;
-            this.rndEXPBoostTrackBar.Location = new System.Drawing.Point(115, 224);
+            this.rndEXPBoostTrackBar.Location = new System.Drawing.Point(114, 3);
             this.rndEXPBoostTrackBar.Maximum = 12;
             this.rndEXPBoostTrackBar.Name = "rndEXPBoostTrackBar";
             this.rndEXPBoostTrackBar.Size = new System.Drawing.Size(145, 45);
@@ -2269,7 +2243,7 @@
             // 
             this.rndEXPBoostLabel.AutoSize = true;
             this.rndEXPBoostLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndEXPBoostLabel.Location = new System.Drawing.Point(11, 224);
+            this.rndEXPBoostLabel.Location = new System.Drawing.Point(10, 3);
             this.rndEXPBoostLabel.Name = "rndEXPBoostLabel";
             this.rndEXPBoostLabel.Size = new System.Drawing.Size(102, 13);
             this.rndEXPBoostLabel.TabIndex = 47;
@@ -2280,7 +2254,7 @@
             // rndEncounterTrackBar
             // 
             this.rndEncounterTrackBar.LargeChange = 2;
-            this.rndEncounterTrackBar.Location = new System.Drawing.Point(115, 167);
+            this.rndEncounterTrackBar.Location = new System.Drawing.Point(114, 4);
             this.rndEncounterTrackBar.Maximum = 4;
             this.rndEncounterTrackBar.Name = "rndEncounterTrackBar";
             this.rndEncounterTrackBar.Size = new System.Drawing.Size(145, 45);
@@ -2294,9 +2268,9 @@
             // 
             this.rndEncounterValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndEncounterValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndEncounterValue.Location = new System.Drawing.Point(6, 187);
+            this.rndEncounterValue.Location = new System.Drawing.Point(3, 17);
             this.rndEncounterValue.Name = "rndEncounterValue";
-            this.rndEncounterValue.Size = new System.Drawing.Size(103, 27);
+            this.rndEncounterValue.Size = new System.Drawing.Size(109, 27);
             this.rndEncounterValue.TabIndex = 38;
             this.rndEncounterValue.Text = "Default";
             this.rndEncounterValue.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -2305,7 +2279,7 @@
             // 
             this.rndEncounterLabel.AutoSize = true;
             this.rndEncounterLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndEncounterLabel.Location = new System.Drawing.Point(17, 174);
+            this.rndEncounterLabel.Location = new System.Drawing.Point(10, 4);
             this.rndEncounterLabel.Name = "rndEncounterLabel";
             this.rndEncounterLabel.Size = new System.Drawing.Size(85, 13);
             this.rndEncounterLabel.TabIndex = 37;
@@ -2371,45 +2345,6 @@
             this.rndToolTip.SetToolTip(this.rndMonsterExpToggle, resources.GetString("rndMonsterExpToggle.ToolTip"));
             this.rndMonsterExpToggle.UseVisualStyleBackColor = true;
             this.rndMonsterExpToggle.CheckedChanged += new System.EventHandler(this.rndMonsterExpToggle_CheckedChanged);
-            // 
-            // rndRiskBackPanel
-            // 
-            this.rndRiskBackPanel.BackColor = System.Drawing.SystemColors.Control;
-            this.rndRiskBackPanel.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.rndRiskBackPanel.Controls.Add(this.rndRiskLabelText);
-            this.rndRiskBackPanel.Controls.Add(this.rndRiskLabel);
-            this.rndRiskBackPanel.Location = new System.Drawing.Point(5, 435);
-            this.rndRiskBackPanel.Name = "rndRiskBackPanel";
-            this.rndRiskBackPanel.Size = new System.Drawing.Size(265, 52);
-            this.rndRiskBackPanel.TabIndex = 27;
-            // 
-            // rndRiskLabelText
-            // 
-            this.rndRiskLabelText.BackColor = System.Drawing.Color.Maroon;
-            this.rndRiskLabelText.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold);
-            this.rndRiskLabelText.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.rndRiskLabelText.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.rndRiskLabelText.Location = new System.Drawing.Point(3, 25);
-            this.rndRiskLabelText.Name = "rndRiskLabelText";
-            this.rndRiskLabelText.Padding = new System.Windows.Forms.Padding(0, 3, 0, 0);
-            this.rndRiskLabelText.Size = new System.Drawing.Size(255, 18);
-            this.rndRiskLabelText.TabIndex = 29;
-            this.rndRiskLabelText.Text = "RISK TEXT";
-            this.rndRiskLabelText.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // rndRiskLabel
-            // 
-            this.rndRiskLabel.BackColor = System.Drawing.Color.Maroon;
-            this.rndRiskLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rndRiskLabel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.rndRiskLabel.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.rndRiskLabel.Location = new System.Drawing.Point(3, 3);
-            this.rndRiskLabel.Name = "rndRiskLabel";
-            this.rndRiskLabel.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
-            this.rndRiskLabel.Size = new System.Drawing.Size(255, 42);
-            this.rndRiskLabel.TabIndex = 28;
-            this.rndRiskLabel.Text = "RISK LEVEL";
-            this.rndRiskLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // rndScalingDropdown
             // 
@@ -2492,43 +2427,25 @@
             // 
             // quaStatsBox
             // 
-            this.quaStatsBox.Controls.Add(this.groupBox3);
-            this.quaStatsBox.Controls.Add(this.rndHitMPValue);
-            this.quaStatsBox.Controls.Add(this.rndHitMPTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndMPRegainTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndHitMPLabel);
-            this.quaStatsBox.Controls.Add(this.rndMPTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndMPRegainValue);
-            this.quaStatsBox.Controls.Add(this.rndStartDefValue);
-            this.quaStatsBox.Controls.Add(this.rndStartHPLabel);
-            this.quaStatsBox.Controls.Add(this.rndHPTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndMPRegainLabel);
-            this.quaStatsBox.Controls.Add(this.rndStartAgiLabel);
-            this.quaStatsBox.Controls.Add(this.rndStartAgiValue);
-            this.quaStatsBox.Controls.Add(this.rndStartMPValue);
-            this.quaStatsBox.Controls.Add(this.rndDefTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndStartMPLabel);
-            this.quaStatsBox.Controls.Add(this.rndStartHPValue);
-            this.quaStatsBox.Controls.Add(this.rndAgiTrackBar);
-            this.quaStatsBox.Controls.Add(this.rndStartDefLabel);
-            this.quaStatsBox.Location = new System.Drawing.Point(286, 3);
+            this.quaStatsBox.Controls.Add(this.flowLayoutPanel1);
+            this.quaStatsBox.Location = new System.Drawing.Point(299, 3);
             this.quaStatsBox.Name = "quaStatsBox";
             this.tableLayoutPanel3.SetRowSpan(this.quaStatsBox, 2);
-            this.quaStatsBox.Size = new System.Drawing.Size(278, 492);
+            this.quaStatsBox.Size = new System.Drawing.Size(290, 492);
             this.quaStatsBox.TabIndex = 27;
             this.quaStatsBox.TabStop = false;
             this.quaStatsBox.Text = "STATS";
             // 
-            // groupBox3
+            // rndEnemyRandoBox
             // 
-            this.groupBox3.Controls.Add(this.checkBoxShuffleEnemyCompositions);
-            this.groupBox3.Controls.Add(this.checkBoxShuffleEnemyTables);
-            this.groupBox3.Location = new System.Drawing.Point(6, 319);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(266, 168);
-            this.groupBox3.TabIndex = 45;
-            this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "ENEMY RANDOMIZER";
+            this.rndEnemyRandoBox.Controls.Add(this.checkBoxShuffleEnemyCompositions);
+            this.rndEnemyRandoBox.Controls.Add(this.checkBoxShuffleEnemyTables);
+            this.rndEnemyRandoBox.Location = new System.Drawing.Point(6, 360);
+            this.rndEnemyRandoBox.Name = "rndEnemyRandoBox";
+            this.rndEnemyRandoBox.Size = new System.Drawing.Size(278, 124);
+            this.rndEnemyRandoBox.TabIndex = 45;
+            this.rndEnemyRandoBox.TabStop = false;
+            this.rndEnemyRandoBox.Text = "ENEMY RANDOMIZER";
             // 
             // checkBoxShuffleEnemyCompositions
             // 
@@ -2541,6 +2458,7 @@
             this.rndToolTip.SetToolTip(this.checkBoxShuffleEnemyCompositions, "Per region, randomizes which monsters from that region appear in local enemy grou" +
         "ps.");
             this.checkBoxShuffleEnemyCompositions.UseVisualStyleBackColor = true;
+            this.checkBoxShuffleEnemyCompositions.CheckedChanged += new System.EventHandler(this.checkBoxShuffleEnemyCompositions_CheckedChanged);
             // 
             // checkBoxShuffleEnemyTables
             // 
@@ -2552,12 +2470,13 @@
             this.checkBoxShuffleEnemyTables.Text = "Shuffle Enemy Tables";
             this.checkBoxShuffleEnemyTables.UseVisualStyleBackColor = true;
             this.checkBoxShuffleEnemyTables.Visible = false;
+            this.checkBoxShuffleEnemyTables.CheckedChanged += new System.EventHandler(this.checkBoxShuffleEnemyTables_CheckedChanged);
             // 
             // rndHitMPValue
             // 
             this.rndHitMPValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndHitMPValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndHitMPValue.Location = new System.Drawing.Point(30, 284);
+            this.rndHitMPValue.Location = new System.Drawing.Point(24, 20);
             this.rndHitMPValue.Name = "rndHitMPValue";
             this.rndHitMPValue.Size = new System.Drawing.Size(58, 26);
             this.rndHitMPValue.TabIndex = 44;
@@ -2567,7 +2486,7 @@
             // rndHitMPTrackBar
             // 
             this.rndHitMPTrackBar.LargeChange = 1;
-            this.rndHitMPTrackBar.Location = new System.Drawing.Point(111, 268);
+            this.rndHitMPTrackBar.Location = new System.Drawing.Point(105, 4);
             this.rndHitMPTrackBar.Maximum = 5;
             this.rndHitMPTrackBar.Name = "rndHitMPTrackBar";
             this.rndHitMPTrackBar.Size = new System.Drawing.Size(145, 45);
@@ -2580,7 +2499,7 @@
             // rndMPRegainTrackBar
             // 
             this.rndMPRegainTrackBar.LargeChange = 2;
-            this.rndMPRegainTrackBar.Location = new System.Drawing.Point(112, 217);
+            this.rndMPRegainTrackBar.Location = new System.Drawing.Point(115, 4);
             this.rndMPRegainTrackBar.Maximum = 12;
             this.rndMPRegainTrackBar.Minimum = 7;
             this.rndMPRegainTrackBar.Name = "rndMPRegainTrackBar";
@@ -2595,7 +2514,7 @@
             // 
             this.rndHitMPLabel.AutoSize = true;
             this.rndHitMPLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndHitMPLabel.Location = new System.Drawing.Point(13, 268);
+            this.rndHitMPLabel.Location = new System.Drawing.Point(7, 4);
             this.rndHitMPLabel.Name = "rndHitMPLabel";
             this.rndHitMPLabel.Size = new System.Drawing.Size(92, 13);
             this.rndHitMPLabel.TabIndex = 43;
@@ -2606,7 +2525,7 @@
             // rndMPTrackBar
             // 
             this.rndMPTrackBar.LargeChange = 3;
-            this.rndMPTrackBar.Location = new System.Drawing.Point(81, 68);
+            this.rndMPTrackBar.Location = new System.Drawing.Point(85, 2);
             this.rndMPTrackBar.Maximum = 30;
             this.rndMPTrackBar.Minimum = 6;
             this.rndMPTrackBar.Name = "rndMPTrackBar";
@@ -2623,7 +2542,7 @@
             // 
             this.rndMPRegainValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndMPRegainValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndMPRegainValue.Location = new System.Drawing.Point(30, 230);
+            this.rndMPRegainValue.Location = new System.Drawing.Point(23, 18);
             this.rndMPRegainValue.Name = "rndMPRegainValue";
             this.rndMPRegainValue.Size = new System.Drawing.Size(58, 26);
             this.rndMPRegainValue.TabIndex = 35;
@@ -2634,7 +2553,7 @@
             // 
             this.rndStartDefValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndStartDefValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartDefValue.Location = new System.Drawing.Point(14, 182);
+            this.rndStartDefValue.Location = new System.Drawing.Point(18, 20);
             this.rndStartDefValue.Name = "rndStartDefValue";
             this.rndStartDefValue.Size = new System.Drawing.Size(58, 26);
             this.rndStartDefValue.TabIndex = 40;
@@ -2645,7 +2564,7 @@
             // 
             this.rndStartHPLabel.AutoSize = true;
             this.rndStartHPLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartHPLabel.Location = new System.Drawing.Point(13, 19);
+            this.rndStartHPLabel.Location = new System.Drawing.Point(17, 4);
             this.rndStartHPLabel.Name = "rndStartHPLabel";
             this.rndStartHPLabel.Size = new System.Drawing.Size(64, 13);
             this.rndStartHPLabel.TabIndex = 30;
@@ -2653,7 +2572,7 @@
             // 
             // rndHPTrackBar
             // 
-            this.rndHPTrackBar.Location = new System.Drawing.Point(81, 19);
+            this.rndHPTrackBar.Location = new System.Drawing.Point(85, 4);
             this.rndHPTrackBar.Maximum = 100;
             this.rndHPTrackBar.Minimum = 20;
             this.rndHPTrackBar.Name = "rndHPTrackBar";
@@ -2669,7 +2588,7 @@
             // 
             this.rndMPRegainLabel.AutoSize = true;
             this.rndMPRegainLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndMPRegainLabel.Location = new System.Drawing.Point(13, 217);
+            this.rndMPRegainLabel.Location = new System.Drawing.Point(6, 5);
             this.rndMPRegainLabel.Name = "rndMPRegainLabel";
             this.rndMPRegainLabel.Size = new System.Drawing.Size(93, 13);
             this.rndMPRegainLabel.TabIndex = 34;
@@ -2682,7 +2601,7 @@
             // 
             this.rndStartAgiLabel.AutoSize = true;
             this.rndStartAgiLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartAgiLabel.Location = new System.Drawing.Point(12, 117);
+            this.rndStartAgiLabel.Location = new System.Drawing.Point(16, 3);
             this.rndStartAgiLabel.Name = "rndStartAgiLabel";
             this.rndStartAgiLabel.Size = new System.Drawing.Size(64, 13);
             this.rndStartAgiLabel.TabIndex = 36;
@@ -2692,7 +2611,7 @@
             // 
             this.rndStartAgiValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndStartAgiValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartAgiValue.Location = new System.Drawing.Point(14, 133);
+            this.rndStartAgiValue.Location = new System.Drawing.Point(18, 19);
             this.rndStartAgiValue.Name = "rndStartAgiValue";
             this.rndStartAgiValue.Size = new System.Drawing.Size(58, 26);
             this.rndStartAgiValue.TabIndex = 37;
@@ -2703,7 +2622,7 @@
             // 
             this.rndStartMPValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndStartMPValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartMPValue.Location = new System.Drawing.Point(14, 84);
+            this.rndStartMPValue.Location = new System.Drawing.Point(18, 18);
             this.rndStartMPValue.Name = "rndStartMPValue";
             this.rndStartMPValue.Size = new System.Drawing.Size(58, 26);
             this.rndStartMPValue.TabIndex = 34;
@@ -2713,7 +2632,7 @@
             // rndDefTrackBar
             // 
             this.rndDefTrackBar.LargeChange = 3;
-            this.rndDefTrackBar.Location = new System.Drawing.Point(81, 166);
+            this.rndDefTrackBar.Location = new System.Drawing.Point(85, 4);
             this.rndDefTrackBar.Maximum = 30;
             this.rndDefTrackBar.Minimum = 2;
             this.rndDefTrackBar.Name = "rndDefTrackBar";
@@ -2729,7 +2648,7 @@
             // 
             this.rndStartMPLabel.AutoSize = true;
             this.rndStartMPLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartMPLabel.Location = new System.Drawing.Point(12, 68);
+            this.rndStartMPLabel.Location = new System.Drawing.Point(16, 2);
             this.rndStartMPLabel.Name = "rndStartMPLabel";
             this.rndStartMPLabel.Size = new System.Drawing.Size(65, 13);
             this.rndStartMPLabel.TabIndex = 33;
@@ -2739,7 +2658,7 @@
             // 
             this.rndStartHPValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rndStartHPValue.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartHPValue.Location = new System.Drawing.Point(15, 35);
+            this.rndStartHPValue.Location = new System.Drawing.Point(19, 20);
             this.rndStartHPValue.Name = "rndStartHPValue";
             this.rndStartHPValue.Size = new System.Drawing.Size(58, 26);
             this.rndStartHPValue.TabIndex = 31;
@@ -2749,7 +2668,7 @@
             // rndAgiTrackBar
             // 
             this.rndAgiTrackBar.LargeChange = 3;
-            this.rndAgiTrackBar.Location = new System.Drawing.Point(81, 117);
+            this.rndAgiTrackBar.Location = new System.Drawing.Point(85, 3);
             this.rndAgiTrackBar.Maximum = 30;
             this.rndAgiTrackBar.Minimum = 2;
             this.rndAgiTrackBar.Name = "rndAgiTrackBar";
@@ -2765,11 +2684,61 @@
             // 
             this.rndStartDefLabel.AutoSize = true;
             this.rndStartDefLabel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndStartDefLabel.Location = new System.Drawing.Point(12, 166);
+            this.rndStartDefLabel.Location = new System.Drawing.Point(16, 4);
             this.rndStartDefLabel.Name = "rndStartDefLabel";
             this.rndStartDefLabel.Size = new System.Drawing.Size(66, 13);
             this.rndStartDefLabel.TabIndex = 39;
             this.rndStartDefLabel.Text = "Starting Def:";
+            // 
+            // rndRiskBox
+            // 
+            this.rndRiskBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.rndRiskBox.Controls.Add(this.rndRiskBackPanel);
+            this.rndRiskBox.Location = new System.Drawing.Point(595, 407);
+            this.rndRiskBox.Name = "rndRiskBox";
+            this.rndRiskBox.Size = new System.Drawing.Size(291, 88);
+            this.rndRiskBox.TabIndex = 28;
+            this.rndRiskBox.TabStop = false;
+            this.rndRiskBox.Text = "ESTIMATED DIFFICULTY";
+            // 
+            // rndRiskBackPanel
+            // 
+            this.rndRiskBackPanel.BackColor = System.Drawing.SystemColors.Control;
+            this.rndRiskBackPanel.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.rndRiskBackPanel.Controls.Add(this.rndRiskLabelText);
+            this.rndRiskBackPanel.Controls.Add(this.rndRiskLabel);
+            this.rndRiskBackPanel.Location = new System.Drawing.Point(6, 19);
+            this.rndRiskBackPanel.Name = "rndRiskBackPanel";
+            this.rndRiskBackPanel.Size = new System.Drawing.Size(279, 64);
+            this.rndRiskBackPanel.TabIndex = 27;
+            // 
+            // rndRiskLabelText
+            // 
+            this.rndRiskLabelText.BackColor = System.Drawing.Color.Maroon;
+            this.rndRiskLabelText.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold);
+            this.rndRiskLabelText.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.rndRiskLabelText.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.rndRiskLabelText.Location = new System.Drawing.Point(3, 30);
+            this.rndRiskLabelText.Name = "rndRiskLabelText";
+            this.rndRiskLabelText.Padding = new System.Windows.Forms.Padding(0, 3, 0, 0);
+            this.rndRiskLabelText.Size = new System.Drawing.Size(269, 18);
+            this.rndRiskLabelText.TabIndex = 29;
+            this.rndRiskLabelText.Text = "RISK TEXT";
+            this.rndRiskLabelText.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            // 
+            // rndRiskLabel
+            // 
+            this.rndRiskLabel.BackColor = System.Drawing.Color.Maroon;
+            this.rndRiskLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rndRiskLabel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.rndRiskLabel.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.rndRiskLabel.Location = new System.Drawing.Point(3, 3);
+            this.rndRiskLabel.Name = "rndRiskLabel";
+            this.rndRiskLabel.Padding = new System.Windows.Forms.Padding(0, 8, 0, 0);
+            this.rndRiskLabel.Size = new System.Drawing.Size(269, 56);
+            this.rndRiskLabel.TabIndex = 28;
+            this.rndRiskLabel.Text = "RISK LEVEL";
+            this.rndRiskLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // tabPage2
             // 
@@ -2778,26 +2747,27 @@
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(573, 504);
+            this.tabPage2.Size = new System.Drawing.Size(898, 504);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "PROGRESSION/GRAPHICS/FUN";
             // 
             // tableLayoutPanel1
             // 
             this.tableLayoutPanel1.BackColor = System.Drawing.SystemColors.Control;
-            this.tableLayoutPanel1.ColumnCount = 2;
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel1.ColumnCount = 3;
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel1.Controls.Add(this.rndProgressionBox, 0, 0);
-            this.tableLayoutPanel1.Controls.Add(this.rndColoursBox, 1, 0);
+            this.tableLayoutPanel1.Controls.Add(this.rndColoursBox, 2, 0);
+            this.tableLayoutPanel1.Controls.Add(this.rndGraphicsBox, 1, 0);
             this.tableLayoutPanel1.Controls.Add(this.rndFunBox, 1, 1);
-            this.tableLayoutPanel1.Controls.Add(this.rndGraphicsBox, 0, 1);
             this.tableLayoutPanel1.Location = new System.Drawing.Point(3, 3);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 2;
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 64.45783F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 35.54217F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(567, 498);
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(889, 498);
             this.tableLayoutPanel1.TabIndex = 14;
             // 
             // rndProgressionBox
@@ -2816,7 +2786,8 @@
             this.rndProgressionBox.Controls.Add(this.rndFastMonasteryToggle);
             this.rndProgressionBox.Location = new System.Drawing.Point(3, 3);
             this.rndProgressionBox.Name = "rndProgressionBox";
-            this.rndProgressionBox.Size = new System.Drawing.Size(277, 315);
+            this.tableLayoutPanel1.SetRowSpan(this.rndProgressionBox, 2);
+            this.rndProgressionBox.Size = new System.Drawing.Size(290, 492);
             this.rndProgressionBox.TabIndex = 0;
             this.rndProgressionBox.TabStop = false;
             this.rndProgressionBox.Text = "PROGRESSION";
@@ -2873,7 +2844,7 @@
             this.rndFastBlueToggle.AutoSize = true;
             this.rndFastBlueToggle.Cursor = System.Windows.Forms.Cursors.Default;
             this.rndFastBlueToggle.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.rndFastBlueToggle.Location = new System.Drawing.Point(6, 283);
+            this.rndFastBlueToggle.Location = new System.Drawing.Point(6, 469);
             this.rndFastBlueToggle.Name = "rndFastBlueToggle";
             this.rndFastBlueToggle.Size = new System.Drawing.Size(98, 17);
             this.rndFastBlueToggle.TabIndex = 21;
@@ -3019,9 +2990,10 @@
             this.rndColoursBox.Controls.Add(this.rndTextPaletteDropdown);
             this.rndColoursBox.Controls.Add(this.rndTextPaletteToggle);
             this.rndColoursBox.Controls.Add(this.rndTextViewPanel);
-            this.rndColoursBox.Location = new System.Drawing.Point(286, 3);
+            this.rndColoursBox.Location = new System.Drawing.Point(595, 3);
             this.rndColoursBox.Name = "rndColoursBox";
-            this.rndColoursBox.Size = new System.Drawing.Size(278, 315);
+            this.tableLayoutPanel1.SetRowSpan(this.rndColoursBox, 2);
+            this.rndColoursBox.Size = new System.Drawing.Size(291, 492);
             this.rndColoursBox.TabIndex = 27;
             this.rndColoursBox.TabStop = false;
             this.rndColoursBox.Text = "COLOURS";
@@ -3034,7 +3006,7 @@
             this.rndSpecialThemeOptions.Items.AddRange(new object[] {
             "RANDOM",
             "CUSTOM"});
-            this.rndSpecialThemeOptions.Location = new System.Drawing.Point(160, 264);
+            this.rndSpecialThemeOptions.Location = new System.Drawing.Point(160, 263);
             this.rndSpecialThemeOptions.Name = "rndSpecialThemeOptions";
             this.rndSpecialThemeOptions.Size = new System.Drawing.Size(112, 21);
             this.rndSpecialThemeOptions.TabIndex = 36;
@@ -3042,7 +3014,7 @@
             // rndSpecialThemeOverride
             // 
             this.rndSpecialThemeOverride.AutoSize = true;
-            this.rndSpecialThemeOverride.Location = new System.Drawing.Point(6, 266);
+            this.rndSpecialThemeOverride.Location = new System.Drawing.Point(6, 265);
             this.rndSpecialThemeOverride.Name = "rndSpecialThemeOverride";
             this.rndSpecialThemeOverride.Size = new System.Drawing.Size(140, 17);
             this.rndSpecialThemeOverride.TabIndex = 35;
@@ -3108,7 +3080,7 @@
             // rndBrianClothesToggle
             // 
             this.rndBrianClothesToggle.AutoSize = true;
-            this.rndBrianClothesToggle.Location = new System.Drawing.Point(6, 243);
+            this.rndBrianClothesToggle.Location = new System.Drawing.Point(6, 242);
             this.rndBrianClothesToggle.Name = "rndBrianClothesToggle";
             this.rndBrianClothesToggle.Size = new System.Drawing.Size(179, 17);
             this.rndBrianClothesToggle.TabIndex = 31;
@@ -3333,6 +3305,62 @@
             this.rndTextLightDark.Text = "◌";
             this.rndTextLightDark.Click += new System.EventHandler(this.rndTextLightDark_Click);
             // 
+            // rndGraphicsBox
+            // 
+            this.rndGraphicsBox.Controls.Add(this.rndCombatExpToggle);
+            this.rndGraphicsBox.Controls.Add(this.rndTextImprovementsToggle);
+            this.rndGraphicsBox.Controls.Add(this.rndHUDLockToggle);
+            this.rndGraphicsBox.Controls.Add(this.rndMaxMessageToggle);
+            this.rndGraphicsBox.Controls.Add(this.rndZoomDropdown);
+            this.rndGraphicsBox.Controls.Add(this.rndZoomToggle);
+            this.rndGraphicsBox.Location = new System.Drawing.Point(299, 3);
+            this.rndGraphicsBox.Name = "rndGraphicsBox";
+            this.rndGraphicsBox.Size = new System.Drawing.Size(290, 243);
+            this.rndGraphicsBox.TabIndex = 28;
+            this.rndGraphicsBox.TabStop = false;
+            this.rndGraphicsBox.Text = "GRAPHICS";
+            // 
+            // rndCombatExpToggle
+            // 
+            this.rndCombatExpToggle.AutoSize = true;
+            this.rndCombatExpToggle.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.rndCombatExpToggle.Location = new System.Drawing.Point(6, 117);
+            this.rndCombatExpToggle.Name = "rndCombatExpToggle";
+            this.rndCombatExpToggle.Size = new System.Drawing.Size(166, 17);
+            this.rndCombatExpToggle.TabIndex = 46;
+            this.rndCombatExpToggle.Text = "Numerical combat experience";
+            this.rndCombatExpToggle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.rndToolTip.SetToolTip(this.rndCombatExpToggle, "Changes the Pause menu Combat experience display value.\r\nInstead of displaying a " +
+        "percentage of progress to next level, \r\nit will display an exact number of requi" +
+        "red experience points.");
+            this.rndCombatExpToggle.UseVisualStyleBackColor = true;
+            // 
+            // rndTextImprovementsToggle
+            // 
+            this.rndTextImprovementsToggle.AutoSize = true;
+            this.rndTextImprovementsToggle.Location = new System.Drawing.Point(6, 19);
+            this.rndTextImprovementsToggle.Name = "rndTextImprovementsToggle";
+            this.rndTextImprovementsToggle.Size = new System.Drawing.Size(140, 17);
+            this.rndTextImprovementsToggle.TabIndex = 22;
+            this.rndTextImprovementsToggle.Text = "Minor text improvements";
+            this.rndToolTip.SetToolTip(this.rndTextImprovementsToggle, "Will replace some unclear menu text.\r\nIn Lost Keys, will add some explanatory tex" +
+        "t to NPCs.");
+            this.rndTextImprovementsToggle.UseVisualStyleBackColor = true;
+            this.rndTextImprovementsToggle.CheckedChanged += new System.EventHandler(this.rndTextImprovementsToggle_CheckedChanged);
+            // 
+            // rndHUDLockToggle
+            // 
+            this.rndHUDLockToggle.AutoSize = true;
+            this.rndHUDLockToggle.Location = new System.Drawing.Point(6, 43);
+            this.rndHUDLockToggle.Name = "rndHUDLockToggle";
+            this.rndHUDLockToggle.Size = new System.Drawing.Size(124, 17);
+            this.rndHUDLockToggle.TabIndex = 21;
+            this.rndHUDLockToggle.Text = "Lock HUD onscreen";
+            this.rndToolTip.SetToolTip(this.rndHUDLockToggle, "HUD will always stay visible, and never transition offscreen.\r\nIt may move offscr" +
+        "een and back on after load, but only once.");
+            this.rndHUDLockToggle.UseVisualStyleBackColor = true;
+            this.rndHUDLockToggle.CheckedChanged += new System.EventHandler(this.rndHUDLockToggle_CheckedChanged);
+            // 
             // rndFunBox
             // 
             this.rndFunBox.Controls.Add(this.rndMusicShuffleToggle);
@@ -3342,9 +3370,9 @@
             this.rndFunBox.Controls.Add(this.rndVowelsToggle);
             this.rndFunBox.Controls.Add(this.rndTextContentDropdown);
             this.rndFunBox.Controls.Add(this.rndRestlessToggle);
-            this.rndFunBox.Location = new System.Drawing.Point(286, 324);
+            this.rndFunBox.Location = new System.Drawing.Point(299, 252);
             this.rndFunBox.Name = "rndFunBox";
-            this.rndFunBox.Size = new System.Drawing.Size(277, 171);
+            this.rndFunBox.Size = new System.Drawing.Size(290, 243);
             this.rndFunBox.TabIndex = 12;
             this.rndFunBox.TabStop = false;
             this.rndFunBox.Text = "FUN";
@@ -3431,46 +3459,6 @@
             this.rndTextContentDropdown.Visible = false;
             this.rndTextContentDropdown.SelectedIndexChanged += new System.EventHandler(this.rndTextContentDropdown_SelectedIndexChanged);
             // 
-            // rndGraphicsBox
-            // 
-            this.rndGraphicsBox.Controls.Add(this.rndTextImprovementsToggle);
-            this.rndGraphicsBox.Controls.Add(this.rndHUDLockToggle);
-            this.rndGraphicsBox.Controls.Add(this.rndMaxMessageToggle);
-            this.rndGraphicsBox.Controls.Add(this.rndZoomDropdown);
-            this.rndGraphicsBox.Controls.Add(this.rndZoomToggle);
-            this.rndGraphicsBox.Location = new System.Drawing.Point(3, 324);
-            this.rndGraphicsBox.Name = "rndGraphicsBox";
-            this.rndGraphicsBox.Size = new System.Drawing.Size(276, 171);
-            this.rndGraphicsBox.TabIndex = 28;
-            this.rndGraphicsBox.TabStop = false;
-            this.rndGraphicsBox.Text = "GRAPHICS";
-            // 
-            // rndTextImprovementsToggle
-            // 
-            this.rndTextImprovementsToggle.AutoSize = true;
-            this.rndTextImprovementsToggle.Location = new System.Drawing.Point(6, 19);
-            this.rndTextImprovementsToggle.Name = "rndTextImprovementsToggle";
-            this.rndTextImprovementsToggle.Size = new System.Drawing.Size(140, 17);
-            this.rndTextImprovementsToggle.TabIndex = 22;
-            this.rndTextImprovementsToggle.Text = "Minor text improvements";
-            this.rndToolTip.SetToolTip(this.rndTextImprovementsToggle, "Will replace some unclear menu text.\r\nIn Lost Keys, will add some explanatory tex" +
-        "t to NPCs.");
-            this.rndTextImprovementsToggle.UseVisualStyleBackColor = true;
-            this.rndTextImprovementsToggle.CheckedChanged += new System.EventHandler(this.rndTextImprovementsToggle_CheckedChanged);
-            // 
-            // rndHUDLockToggle
-            // 
-            this.rndHUDLockToggle.AutoSize = true;
-            this.rndHUDLockToggle.Location = new System.Drawing.Point(6, 43);
-            this.rndHUDLockToggle.Name = "rndHUDLockToggle";
-            this.rndHUDLockToggle.Size = new System.Drawing.Size(124, 17);
-            this.rndHUDLockToggle.TabIndex = 21;
-            this.rndHUDLockToggle.Text = "Lock HUD onscreen";
-            this.rndToolTip.SetToolTip(this.rndHUDLockToggle, "HUD will always stay visible, and never transition offscreen.\r\nIt may move offscr" +
-        "een and back on after load, but only once.");
-            this.rndHUDLockToggle.UseVisualStyleBackColor = true;
-            this.rndHUDLockToggle.CheckedChanged += new System.EventHandler(this.rndHUDLockToggle_CheckedChanged);
-            // 
             // tabPage3
             // 
             this.tabPage3.BackColor = System.Drawing.SystemColors.Control;
@@ -3478,7 +3466,7 @@
             this.tabPage3.Controls.Add(this.expSetupBox);
             this.tabPage3.Location = new System.Drawing.Point(4, 22);
             this.tabPage3.Name = "tabPage3";
-            this.tabPage3.Size = new System.Drawing.Size(573, 504);
+            this.tabPage3.Size = new System.Drawing.Size(898, 504);
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Text = "FILE EXPORT/CHECKSUM";
             // 
@@ -3490,7 +3478,7 @@
             this.groupBox1.Controls.Add(this.crcFileButton);
             this.groupBox1.Location = new System.Drawing.Point(6, 300);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(561, 199);
+            this.groupBox1.Size = new System.Drawing.Size(889, 199);
             this.groupBox1.TabIndex = 30;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "CHECKSUM REPAIR TOOL";
@@ -3500,7 +3488,7 @@
             this.crcInfoBox.Controls.Add(this.crcErrorLabel);
             this.crcInfoBox.Location = new System.Drawing.Point(55, 34);
             this.crcInfoBox.Name = "crcInfoBox";
-            this.crcInfoBox.Size = new System.Drawing.Size(452, 46);
+            this.crcInfoBox.Size = new System.Drawing.Size(776, 46);
             this.crcInfoBox.TabIndex = 38;
             this.crcInfoBox.TabStop = false;
             this.crcInfoBox.Text = "Information";
@@ -3511,7 +3499,7 @@
             this.crcErrorLabel.ForeColor = System.Drawing.Color.Firebrick;
             this.crcErrorLabel.Location = new System.Drawing.Point(6, 16);
             this.crcErrorLabel.Name = "crcErrorLabel";
-            this.crcErrorLabel.Size = new System.Drawing.Size(440, 24);
+            this.crcErrorLabel.Size = new System.Drawing.Size(764, 24);
             this.crcErrorLabel.TabIndex = 36;
             this.crcErrorLabel.Text = "ERROR:";
             this.crcErrorLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -3521,7 +3509,7 @@
             // 
             this.crcHelpLabel.AutoSize = true;
             this.crcHelpLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
-            this.crcHelpLabel.Location = new System.Drawing.Point(531, 13);
+            this.crcHelpLabel.Location = new System.Drawing.Point(858, 16);
             this.crcHelpLabel.Name = "crcHelpLabel";
             this.crcHelpLabel.Size = new System.Drawing.Size(25, 26);
             this.crcHelpLabel.TabIndex = 37;
@@ -3531,7 +3519,7 @@
             // crcRepairButton
             // 
             this.crcRepairButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.crcRepairButton.Location = new System.Drawing.Point(375, 97);
+            this.crcRepairButton.Location = new System.Drawing.Point(699, 97);
             this.crcRepairButton.Name = "crcRepairButton";
             this.crcRepairButton.Size = new System.Drawing.Size(132, 61);
             this.crcRepairButton.TabIndex = 35;
@@ -3567,7 +3555,7 @@
             this.expSetupBox.Controls.Add(this.expGenerateButton);
             this.expSetupBox.Location = new System.Drawing.Point(6, 6);
             this.expSetupBox.Name = "expSetupBox";
-            this.expSetupBox.Size = new System.Drawing.Size(561, 288);
+            this.expSetupBox.Size = new System.Drawing.Size(889, 288);
             this.expSetupBox.TabIndex = 28;
             this.expSetupBox.TabStop = false;
             this.expSetupBox.Text = "FILE / PATCH EXPORT";
@@ -3575,7 +3563,7 @@
             // expSeedTitleToggle
             // 
             this.expSeedTitleToggle.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.expSeedTitleToggle.Location = new System.Drawing.Point(205, 222);
+            this.expSeedTitleToggle.Location = new System.Drawing.Point(252, 211);
             this.expSeedTitleToggle.Name = "expSeedTitleToggle";
             this.expSeedTitleToggle.Size = new System.Drawing.Size(161, 19);
             this.expSeedTitleToggle.TabIndex = 43;
@@ -3590,7 +3578,7 @@
             this.expFakeZ64Button.Enabled = false;
             this.expFakeZ64Button.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.expFakeZ64Button.ForeColor = System.Drawing.SystemColors.ActiveBorder;
-            this.expFakeZ64Button.Location = new System.Drawing.Point(25, 151);
+            this.expFakeZ64Button.Location = new System.Drawing.Point(40, 151);
             this.expFakeZ64Button.Name = "expFakeZ64Button";
             this.expFakeZ64Button.Size = new System.Drawing.Size(91, 61);
             this.expFakeZ64Button.TabIndex = 42;
@@ -3603,7 +3591,7 @@
             this.expSeedNameToggle.Checked = true;
             this.expSeedNameToggle.CheckState = System.Windows.Forms.CheckState.Checked;
             this.expSeedNameToggle.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.expSeedNameToggle.Location = new System.Drawing.Point(205, 198);
+            this.expSeedNameToggle.Location = new System.Drawing.Point(252, 187);
             this.expSeedNameToggle.Name = "expSeedNameToggle";
             this.expSeedNameToggle.Size = new System.Drawing.Size(161, 19);
             this.expSeedNameToggle.TabIndex = 41;
@@ -3615,7 +3603,7 @@
             // expDatetimeToggle
             // 
             this.expDatetimeToggle.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.expDatetimeToggle.Location = new System.Drawing.Point(205, 246);
+            this.expDatetimeToggle.Location = new System.Drawing.Point(252, 235);
             this.expDatetimeToggle.Name = "expDatetimeToggle";
             this.expDatetimeToggle.Size = new System.Drawing.Size(161, 22);
             this.expDatetimeToggle.TabIndex = 40;
@@ -3630,7 +3618,7 @@
             this.groupBox2.Controls.Add(this.rndErrorLabel);
             this.groupBox2.Location = new System.Drawing.Point(172, 19);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(381, 76);
+            this.groupBox2.Size = new System.Drawing.Size(711, 76);
             this.groupBox2.TabIndex = 39;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Information";
@@ -3641,7 +3629,7 @@
             this.rndErrorLabel.ForeColor = System.Drawing.Color.Firebrick;
             this.rndErrorLabel.Location = new System.Drawing.Point(6, 16);
             this.rndErrorLabel.Name = "rndErrorLabel";
-            this.rndErrorLabel.Size = new System.Drawing.Size(369, 46);
+            this.rndErrorLabel.Size = new System.Drawing.Size(699, 46);
             this.rndErrorLabel.TabIndex = 30;
             this.rndErrorLabel.Text = "No file loaded.";
             this.rndErrorLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -3689,7 +3677,7 @@
             this.ReferenceTab.Controls.Add(this.refTabControl);
             this.ReferenceTab.Location = new System.Drawing.Point(4, 5);
             this.ReferenceTab.Name = "ReferenceTab";
-            this.ReferenceTab.Size = new System.Drawing.Size(596, 581);
+            this.ReferenceTab.Size = new System.Drawing.Size(914, 569);
             this.ReferenceTab.TabIndex = 4;
             this.ReferenceTab.Text = "Quest 64 Reference";
             this.ReferenceTab.UseVisualStyleBackColor = true;
@@ -3705,7 +3693,7 @@
             this.refTabControl.Location = new System.Drawing.Point(3, 3);
             this.refTabControl.Name = "refTabControl";
             this.refTabControl.SelectedIndex = 0;
-            this.refTabControl.Size = new System.Drawing.Size(590, 564);
+            this.refTabControl.Size = new System.Drawing.Size(908, 564);
             this.refTabControl.TabIndex = 0;
             // 
             // refSpellTab
@@ -3715,7 +3703,7 @@
             this.refSpellTab.Location = new System.Drawing.Point(4, 22);
             this.refSpellTab.Name = "refSpellTab";
             this.refSpellTab.Padding = new System.Windows.Forms.Padding(3);
-            this.refSpellTab.Size = new System.Drawing.Size(582, 538);
+            this.refSpellTab.Size = new System.Drawing.Size(900, 538);
             this.refSpellTab.TabIndex = 0;
             this.refSpellTab.Text = "SPELLS";
             // 
@@ -3727,30 +3715,31 @@
             this.spellsDataGridView.AllowUserToResizeRows = false;
             this.spellsDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.spellsDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle127.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle127.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle127.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle127.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle127.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle127.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle127.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.spellsDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle127;
+            dataGridViewCellStyle19.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle19.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle19.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle19.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle19.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle19.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle19.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.spellsDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle19;
             this.spellsDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.spellsDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.ID,
             this.Column1,
             this.Column2,
             this.Column3,
             this.Column4,
             this.Column5,
             this.Column11});
-            dataGridViewCellStyle128.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle128.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle128.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle128.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle128.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle128.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle128.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.spellsDataGridView.DefaultCellStyle = dataGridViewCellStyle128;
+            dataGridViewCellStyle20.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle20.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle20.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle20.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle20.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle20.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.spellsDataGridView.DefaultCellStyle = dataGridViewCellStyle20;
             this.spellsDataGridView.Location = new System.Drawing.Point(6, 6);
             this.spellsDataGridView.Name = "spellsDataGridView";
             this.spellsDataGridView.ReadOnly = true;
@@ -3758,19 +3747,26 @@
             this.spellsDataGridView.ShowCellErrors = false;
             this.spellsDataGridView.ShowEditingIcon = false;
             this.spellsDataGridView.ShowRowErrors = false;
-            this.spellsDataGridView.Size = new System.Drawing.Size(570, 526);
+            this.spellsDataGridView.Size = new System.Drawing.Size(888, 526);
             this.spellsDataGridView.TabIndex = 0;
+            // 
+            // ID
+            // 
+            this.ID.FillWeight = 89.55223F;
+            this.ID.HeaderText = "ID";
+            this.ID.MaxInputLength = 2;
+            this.ID.Name = "ID";
+            this.ID.ReadOnly = true;
             // 
             // Column1
             // 
-            this.Column1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.Column1.HeaderText = "NAME";
             this.Column1.Name = "Column1";
             this.Column1.ReadOnly = true;
-            this.Column1.Width = 63;
             // 
             // Column2
             // 
+            this.Column2.FillWeight = 102.0896F;
             this.Column2.HeaderText = "ELEMENT";
             this.Column2.Name = "Column2";
             this.Column2.ReadOnly = true;
@@ -3781,18 +3777,21 @@
             // 
             // Column3
             // 
+            this.Column3.FillWeight = 102.0896F;
             this.Column3.HeaderText = "LEVEL";
             this.Column3.Name = "Column3";
             this.Column3.ReadOnly = true;
             // 
             // Column4
             // 
+            this.Column4.FillWeight = 102.0896F;
             this.Column4.HeaderText = "DAMAGE";
             this.Column4.Name = "Column4";
             this.Column4.ReadOnly = true;
             // 
             // Column5
             // 
+            this.Column5.FillWeight = 102.0896F;
             this.Column5.HeaderText = "ACCURACY";
             this.Column5.Name = "Column5";
             this.Column5.ReadOnly = true;
@@ -3801,6 +3800,7 @@
             // 
             // Column11
             // 
+            this.Column11.FillWeight = 102.0896F;
             this.Column11.HeaderText = "HITS";
             this.Column11.Name = "Column11";
             this.Column11.ReadOnly = true;
@@ -3812,7 +3812,7 @@
             this.refMonstersTab.Location = new System.Drawing.Point(4, 22);
             this.refMonstersTab.Name = "refMonstersTab";
             this.refMonstersTab.Padding = new System.Windows.Forms.Padding(3);
-            this.refMonstersTab.Size = new System.Drawing.Size(582, 538);
+            this.refMonstersTab.Size = new System.Drawing.Size(900, 538);
             this.refMonstersTab.TabIndex = 1;
             this.refMonstersTab.Text = "MONSTERS";
             // 
@@ -3824,14 +3824,14 @@
             this.monsterDataGridView.AllowUserToResizeRows = false;
             this.monsterDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.monsterDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle129.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle129.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle129.Font = new System.Drawing.Font("Microsoft Sans Serif", 7F);
-            dataGridViewCellStyle129.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle129.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle129.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle129.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.monsterDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle129;
+            dataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle21.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle21.Font = new System.Drawing.Font("Microsoft Sans Serif", 7F);
+            dataGridViewCellStyle21.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle21.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle21.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle21.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.monsterDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle21;
             this.monsterDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.monsterDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn1,
@@ -3844,14 +3844,14 @@
             this.Column7,
             this.Column12,
             this.Column13});
-            dataGridViewCellStyle130.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle130.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle130.Font = new System.Drawing.Font("Microsoft Sans Serif", 7F);
-            dataGridViewCellStyle130.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle130.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle130.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle130.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.monsterDataGridView.DefaultCellStyle = dataGridViewCellStyle130;
+            dataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle22.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle22.Font = new System.Drawing.Font("Microsoft Sans Serif", 7F);
+            dataGridViewCellStyle22.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle22.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle22.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle22.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.monsterDataGridView.DefaultCellStyle = dataGridViewCellStyle22;
             this.monsterDataGridView.Location = new System.Drawing.Point(6, 6);
             this.monsterDataGridView.Name = "monsterDataGridView";
             this.monsterDataGridView.ReadOnly = true;
@@ -3859,7 +3859,7 @@
             this.monsterDataGridView.ShowCellErrors = false;
             this.monsterDataGridView.ShowEditingIcon = false;
             this.monsterDataGridView.ShowRowErrors = false;
-            this.monsterDataGridView.Size = new System.Drawing.Size(570, 514);
+            this.monsterDataGridView.Size = new System.Drawing.Size(888, 514);
             this.monsterDataGridView.TabIndex = 1;
             // 
             // dataGridViewTextBoxColumn1
@@ -3947,7 +3947,7 @@
             this.refHPTab.Location = new System.Drawing.Point(4, 22);
             this.refHPTab.Name = "refHPTab";
             this.refHPTab.Padding = new System.Windows.Forms.Padding(3);
-            this.refHPTab.Size = new System.Drawing.Size(582, 538);
+            this.refHPTab.Size = new System.Drawing.Size(900, 538);
             this.refHPTab.TabIndex = 3;
             this.refHPTab.Text = "HP/MP";
             // 
@@ -3959,14 +3959,14 @@
             this.hpmpDataGridView.AllowUserToResizeRows = false;
             this.hpmpDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.hpmpDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle131.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle131.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle131.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle131.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle131.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle131.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle131.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.hpmpDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle131;
+            dataGridViewCellStyle23.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle23.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle23.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle23.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle23.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle23.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle23.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.hpmpDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle23;
             this.hpmpDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.hpmpDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn9,
@@ -3975,14 +3975,14 @@
             this.dataGridViewTextBoxColumn12,
             this.dataGridViewTextBoxColumn13,
             this.dataGridViewTextBoxColumn14});
-            dataGridViewCellStyle134.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle134.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle134.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle134.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle134.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle134.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle134.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.hpmpDataGridView.DefaultCellStyle = dataGridViewCellStyle134;
+            dataGridViewCellStyle26.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle26.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle26.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle26.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle26.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle26.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle26.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.hpmpDataGridView.DefaultCellStyle = dataGridViewCellStyle26;
             this.hpmpDataGridView.Location = new System.Drawing.Point(6, 6);
             this.hpmpDataGridView.Name = "hpmpDataGridView";
             this.hpmpDataGridView.ReadOnly = true;
@@ -3991,14 +3991,14 @@
             this.hpmpDataGridView.ShowCellErrors = false;
             this.hpmpDataGridView.ShowEditingIcon = false;
             this.hpmpDataGridView.ShowRowErrors = false;
-            this.hpmpDataGridView.Size = new System.Drawing.Size(570, 514);
+            this.hpmpDataGridView.Size = new System.Drawing.Size(888, 514);
             this.hpmpDataGridView.TabIndex = 2;
             // 
             // dataGridViewTextBoxColumn9
             // 
             this.dataGridViewTextBoxColumn9.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle132.BackColor = System.Drawing.Color.MistyRose;
-            this.dataGridViewTextBoxColumn9.DefaultCellStyle = dataGridViewCellStyle132;
+            dataGridViewCellStyle24.BackColor = System.Drawing.Color.MistyRose;
+            this.dataGridViewTextBoxColumn9.DefaultCellStyle = dataGridViewCellStyle24;
             this.dataGridViewTextBoxColumn9.HeaderText = "HP VALUE*";
             this.dataGridViewTextBoxColumn9.Name = "dataGridViewTextBoxColumn9";
             this.dataGridViewTextBoxColumn9.ReadOnly = true;
@@ -4019,8 +4019,8 @@
             // dataGridViewTextBoxColumn12
             // 
             this.dataGridViewTextBoxColumn12.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle133.BackColor = System.Drawing.Color.Azure;
-            this.dataGridViewTextBoxColumn12.DefaultCellStyle = dataGridViewCellStyle133;
+            dataGridViewCellStyle25.BackColor = System.Drawing.Color.Azure;
+            this.dataGridViewTextBoxColumn12.DefaultCellStyle = dataGridViewCellStyle25;
             this.dataGridViewTextBoxColumn12.HeaderText = "MP VALUE";
             this.dataGridViewTextBoxColumn12.Name = "dataGridViewTextBoxColumn12";
             this.dataGridViewTextBoxColumn12.ReadOnly = true;
@@ -4045,7 +4045,7 @@
             this.refAGITab.Location = new System.Drawing.Point(4, 22);
             this.refAGITab.Name = "refAGITab";
             this.refAGITab.Padding = new System.Windows.Forms.Padding(3);
-            this.refAGITab.Size = new System.Drawing.Size(582, 538);
+            this.refAGITab.Size = new System.Drawing.Size(900, 538);
             this.refAGITab.TabIndex = 4;
             this.refAGITab.Text = "AGI/DEF";
             // 
@@ -4057,14 +4057,14 @@
             this.agidefDataGridView.AllowUserToResizeRows = false;
             this.agidefDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.agidefDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle135.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle135.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle135.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle135.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle135.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle135.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle135.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.agidefDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle135;
+            dataGridViewCellStyle27.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle27.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle27.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle27.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle27.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle27.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle27.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.agidefDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle27;
             this.agidefDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.agidefDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn15,
@@ -4073,14 +4073,14 @@
             this.dataGridViewTextBoxColumn18,
             this.dataGridViewTextBoxColumn19,
             this.dataGridViewTextBoxColumn20});
-            dataGridViewCellStyle138.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle138.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle138.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle138.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle138.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle138.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle138.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.agidefDataGridView.DefaultCellStyle = dataGridViewCellStyle138;
+            dataGridViewCellStyle30.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle30.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle30.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle30.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle30.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle30.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle30.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.agidefDataGridView.DefaultCellStyle = dataGridViewCellStyle30;
             this.agidefDataGridView.Location = new System.Drawing.Point(6, 6);
             this.agidefDataGridView.Name = "agidefDataGridView";
             this.agidefDataGridView.ReadOnly = true;
@@ -4089,14 +4089,14 @@
             this.agidefDataGridView.ShowCellErrors = false;
             this.agidefDataGridView.ShowEditingIcon = false;
             this.agidefDataGridView.ShowRowErrors = false;
-            this.agidefDataGridView.Size = new System.Drawing.Size(570, 514);
+            this.agidefDataGridView.Size = new System.Drawing.Size(888, 514);
             this.agidefDataGridView.TabIndex = 3;
             // 
             // dataGridViewTextBoxColumn15
             // 
             this.dataGridViewTextBoxColumn15.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle136.BackColor = System.Drawing.Color.Honeydew;
-            this.dataGridViewTextBoxColumn15.DefaultCellStyle = dataGridViewCellStyle136;
+            dataGridViewCellStyle28.BackColor = System.Drawing.Color.Honeydew;
+            this.dataGridViewTextBoxColumn15.DefaultCellStyle = dataGridViewCellStyle28;
             this.dataGridViewTextBoxColumn15.HeaderText = "AGILITY";
             this.dataGridViewTextBoxColumn15.Name = "dataGridViewTextBoxColumn15";
             this.dataGridViewTextBoxColumn15.ReadOnly = true;
@@ -4117,8 +4117,8 @@
             // dataGridViewTextBoxColumn18
             // 
             this.dataGridViewTextBoxColumn18.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle137.BackColor = System.Drawing.Color.Bisque;
-            this.dataGridViewTextBoxColumn18.DefaultCellStyle = dataGridViewCellStyle137;
+            dataGridViewCellStyle29.BackColor = System.Drawing.Color.Bisque;
+            this.dataGridViewTextBoxColumn18.DefaultCellStyle = dataGridViewCellStyle29;
             this.dataGridViewTextBoxColumn18.HeaderText = "DEFENSE";
             this.dataGridViewTextBoxColumn18.Name = "dataGridViewTextBoxColumn18";
             this.dataGridViewTextBoxColumn18.ReadOnly = true;
@@ -4143,7 +4143,7 @@
             this.refCMBTab.Location = new System.Drawing.Point(4, 22);
             this.refCMBTab.Name = "refCMBTab";
             this.refCMBTab.Padding = new System.Windows.Forms.Padding(3);
-            this.refCMBTab.Size = new System.Drawing.Size(582, 538);
+            this.refCMBTab.Size = new System.Drawing.Size(900, 538);
             this.refCMBTab.TabIndex = 5;
             this.refCMBTab.Text = "COMBAT LVL";
             // 
@@ -4155,14 +4155,14 @@
             this.combatDataGridView.AllowUserToResizeRows = false;
             this.combatDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.combatDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle139.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle139.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle139.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle139.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle139.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle139.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle139.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.combatDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle139;
+            dataGridViewCellStyle31.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle31.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle31.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle31.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle31.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle31.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle31.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.combatDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle31;
             this.combatDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.combatDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn21,
@@ -4171,14 +4171,14 @@
             this.dataGridViewTextBoxColumn24,
             this.dataGridViewTextBoxColumn25,
             this.dataGridViewTextBoxColumn26});
-            dataGridViewCellStyle142.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle142.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle142.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle142.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle142.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle142.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle142.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.combatDataGridView.DefaultCellStyle = dataGridViewCellStyle142;
+            dataGridViewCellStyle34.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle34.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle34.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle34.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle34.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle34.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle34.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.combatDataGridView.DefaultCellStyle = dataGridViewCellStyle34;
             this.combatDataGridView.Location = new System.Drawing.Point(6, 6);
             this.combatDataGridView.Name = "combatDataGridView";
             this.combatDataGridView.ReadOnly = true;
@@ -4187,14 +4187,14 @@
             this.combatDataGridView.ShowCellErrors = false;
             this.combatDataGridView.ShowEditingIcon = false;
             this.combatDataGridView.ShowRowErrors = false;
-            this.combatDataGridView.Size = new System.Drawing.Size(570, 514);
+            this.combatDataGridView.Size = new System.Drawing.Size(888, 514);
             this.combatDataGridView.TabIndex = 4;
             // 
             // dataGridViewTextBoxColumn21
             // 
             this.dataGridViewTextBoxColumn21.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle140.BackColor = System.Drawing.Color.Thistle;
-            this.dataGridViewTextBoxColumn21.DefaultCellStyle = dataGridViewCellStyle140;
+            dataGridViewCellStyle32.BackColor = System.Drawing.Color.Thistle;
+            this.dataGridViewTextBoxColumn21.DefaultCellStyle = dataGridViewCellStyle32;
             this.dataGridViewTextBoxColumn21.HeaderText = "COMBAT LVL";
             this.dataGridViewTextBoxColumn21.Name = "dataGridViewTextBoxColumn21";
             this.dataGridViewTextBoxColumn21.ReadOnly = true;
@@ -4215,8 +4215,8 @@
             // dataGridViewTextBoxColumn24
             // 
             this.dataGridViewTextBoxColumn24.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle141.BackColor = System.Drawing.Color.Thistle;
-            this.dataGridViewTextBoxColumn24.DefaultCellStyle = dataGridViewCellStyle141;
+            dataGridViewCellStyle33.BackColor = System.Drawing.Color.Thistle;
+            this.dataGridViewTextBoxColumn24.DefaultCellStyle = dataGridViewCellStyle33;
             this.dataGridViewTextBoxColumn24.HeaderText = "COMBAT LVL";
             this.dataGridViewTextBoxColumn24.Name = "dataGridViewTextBoxColumn24";
             this.dataGridViewTextBoxColumn24.ReadOnly = true;
@@ -4240,7 +4240,7 @@
             this.refHintedTab.Controls.Add(this.hintedDataGridView);
             this.refHintedTab.Location = new System.Drawing.Point(4, 22);
             this.refHintedTab.Name = "refHintedTab";
-            this.refHintedTab.Size = new System.Drawing.Size(582, 538);
+            this.refHintedTab.Size = new System.Drawing.Size(900, 538);
             this.refHintedTab.TabIndex = 2;
             this.refHintedTab.Text = "SHUFFLED NAMES";
             // 
@@ -4252,14 +4252,14 @@
             this.hintedDataGridView.AllowUserToResizeRows = false;
             this.hintedDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.hintedDataGridView.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle143.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle143.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle143.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle143.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle143.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle143.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle143.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.hintedDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle143;
+            dataGridViewCellStyle35.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle35.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle35.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle35.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle35.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle35.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle35.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.hintedDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle35;
             this.hintedDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.hintedDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn6,
@@ -4267,14 +4267,14 @@
             this.Column8,
             this.dataGridViewTextBoxColumn8,
             this.Column9});
-            dataGridViewCellStyle144.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle144.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle144.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            dataGridViewCellStyle144.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle144.SelectionBackColor = System.Drawing.Color.DarkRed;
-            dataGridViewCellStyle144.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle144.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.hintedDataGridView.DefaultCellStyle = dataGridViewCellStyle144;
+            dataGridViewCellStyle36.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle36.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle36.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            dataGridViewCellStyle36.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle36.SelectionBackColor = System.Drawing.Color.DarkRed;
+            dataGridViewCellStyle36.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle36.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.hintedDataGridView.DefaultCellStyle = dataGridViewCellStyle36;
             this.hintedDataGridView.Location = new System.Drawing.Point(6, 6);
             this.hintedDataGridView.Name = "hintedDataGridView";
             this.hintedDataGridView.ReadOnly = true;
@@ -4283,7 +4283,7 @@
             this.hintedDataGridView.ShowCellErrors = false;
             this.hintedDataGridView.ShowEditingIcon = false;
             this.hintedDataGridView.ShowRowErrors = false;
-            this.hintedDataGridView.Size = new System.Drawing.Size(570, 514);
+            this.hintedDataGridView.Size = new System.Drawing.Size(891, 514);
             this.hintedDataGridView.TabIndex = 1;
             // 
             // dataGridViewTextBoxColumn6
@@ -4332,7 +4332,7 @@
             this.CustomTab.Controls.Add(this.advAddressText);
             this.CustomTab.Location = new System.Drawing.Point(4, 5);
             this.CustomTab.Name = "CustomTab";
-            this.CustomTab.Size = new System.Drawing.Size(596, 581);
+            this.CustomTab.Size = new System.Drawing.Size(914, 569);
             this.CustomTab.TabIndex = 2;
             this.CustomTab.Text = "Generic Patch Generator";
             // 
@@ -4351,7 +4351,7 @@
             // 
             this.advHelpLabel.AutoSize = true;
             this.advHelpLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
-            this.advHelpLabel.Location = new System.Drawing.Point(568, 3);
+            this.advHelpLabel.Location = new System.Drawing.Point(886, 5);
             this.advHelpLabel.Name = "advHelpLabel";
             this.advHelpLabel.Size = new System.Drawing.Size(25, 26);
             this.advHelpLabel.TabIndex = 18;
@@ -4387,7 +4387,7 @@
             // advGenerateButton
             // 
             this.advGenerateButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.advGenerateButton.Location = new System.Drawing.Point(471, 526);
+            this.advGenerateButton.Location = new System.Drawing.Point(795, 525);
             this.advGenerateButton.Name = "advGenerateButton";
             this.advGenerateButton.Size = new System.Drawing.Size(116, 35);
             this.advGenerateButton.TabIndex = 2;
@@ -4411,7 +4411,7 @@
             this.advContentText.Multiline = true;
             this.advContentText.Name = "advContentText";
             this.advContentText.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.advContentText.Size = new System.Drawing.Size(574, 475);
+            this.advContentText.Size = new System.Drawing.Size(898, 475);
             this.advContentText.TabIndex = 16;
             this.advContentText.TextChanged += new System.EventHandler(this.advContentText_TextChanged);
             // 
@@ -4453,7 +4453,7 @@
             this.ReaderTab.Controls.Add(this.binContentTextBox);
             this.ReaderTab.Location = new System.Drawing.Point(4, 5);
             this.ReaderTab.Name = "ReaderTab";
-            this.ReaderTab.Size = new System.Drawing.Size(596, 581);
+            this.ReaderTab.Size = new System.Drawing.Size(914, 569);
             this.ReaderTab.TabIndex = 3;
             this.ReaderTab.Text = "Binary File Reader";
             // 
@@ -4461,7 +4461,7 @@
             // 
             this.binExtractionOutput.AutoSize = true;
             this.binExtractionOutput.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.binExtractionOutput.Location = new System.Drawing.Point(253, 45);
+            this.binExtractionOutput.Location = new System.Drawing.Point(357, 45);
             this.binExtractionOutput.Name = "binExtractionOutput";
             this.binExtractionOutput.Size = new System.Drawing.Size(87, 13);
             this.binExtractionOutput.TabIndex = 33;
@@ -4470,18 +4470,18 @@
             // 
             // binOutputTextBox
             // 
-            this.binOutputTextBox.Location = new System.Drawing.Point(256, 61);
+            this.binOutputTextBox.Location = new System.Drawing.Point(360, 61);
             this.binOutputTextBox.MaxLength = 131044;
             this.binOutputTextBox.Multiline = true;
             this.binOutputTextBox.Name = "binOutputTextBox";
             this.binOutputTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.binOutputTextBox.Size = new System.Drawing.Size(330, 435);
+            this.binOutputTextBox.Size = new System.Drawing.Size(541, 435);
             this.binOutputTextBox.TabIndex = 32;
             // 
             // binVerboseLog
             // 
             this.binVerboseLog.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.binVerboseLog.Location = new System.Drawing.Point(265, 517);
+            this.binVerboseLog.Location = new System.Drawing.Point(484, 516);
             this.binVerboseLog.Name = "binVerboseLog";
             this.binVerboseLog.Size = new System.Drawing.Size(192, 17);
             this.binVerboseLog.TabIndex = 31;
@@ -4588,7 +4588,7 @@
             // 
             this.binHelpLabel.AutoSize = true;
             this.binHelpLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
-            this.binHelpLabel.Location = new System.Drawing.Point(568, 3);
+            this.binHelpLabel.Location = new System.Drawing.Point(876, 10);
             this.binHelpLabel.Name = "binHelpLabel";
             this.binHelpLabel.Size = new System.Drawing.Size(25, 26);
             this.binHelpLabel.TabIndex = 25;
@@ -4599,7 +4599,7 @@
             // 
             this.binFilenameLabel.AutoSize = true;
             this.binFilenameLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.binFilenameLabel.Location = new System.Drawing.Point(262, 541);
+            this.binFilenameLabel.Location = new System.Drawing.Point(481, 540);
             this.binFilenameLabel.Name = "binFilenameLabel";
             this.binFilenameLabel.Size = new System.Drawing.Size(63, 13);
             this.binFilenameLabel.TabIndex = 22;
@@ -4622,7 +4622,7 @@
             // binGenerateButton
             // 
             this.binGenerateButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.binGenerateButton.Location = new System.Drawing.Point(477, 513);
+            this.binGenerateButton.Location = new System.Drawing.Point(792, 512);
             this.binGenerateButton.Name = "binGenerateButton";
             this.binGenerateButton.Size = new System.Drawing.Size(109, 48);
             this.binGenerateButton.TabIndex = 21;
@@ -4632,10 +4632,10 @@
             // 
             // binFilenameTextBox
             // 
-            this.binFilenameTextBox.Location = new System.Drawing.Point(327, 538);
+            this.binFilenameTextBox.Location = new System.Drawing.Point(550, 537);
             this.binFilenameTextBox.MaxLength = 48;
             this.binFilenameTextBox.Name = "binFilenameTextBox";
-            this.binFilenameTextBox.Size = new System.Drawing.Size(130, 20);
+            this.binFilenameTextBox.Size = new System.Drawing.Size(222, 20);
             this.binFilenameTextBox.TabIndex = 20;
             this.binFilenameTextBox.TextChanged += new System.EventHandler(this.binFilenameTextBox_TextChanged);
             // 
@@ -4646,7 +4646,7 @@
             this.binContentTextBox.Multiline = true;
             this.binContentTextBox.Name = "binContentTextBox";
             this.binContentTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.binContentTextBox.Size = new System.Drawing.Size(228, 435);
+            this.binContentTextBox.Size = new System.Drawing.Size(315, 435);
             this.binContentTextBox.TabIndex = 23;
             this.binContentTextBox.TextChanged += new System.EventHandler(this.binContentTextBox_TextChanged);
             // 
@@ -4656,7 +4656,7 @@
             this.DecoderTab.Controls.Add(this.rleDecompGroupBox);
             this.DecoderTab.Location = new System.Drawing.Point(4, 5);
             this.DecoderTab.Name = "DecoderTab";
-            this.DecoderTab.Size = new System.Drawing.Size(596, 581);
+            this.DecoderTab.Size = new System.Drawing.Size(914, 569);
             this.DecoderTab.TabIndex = 6;
             this.DecoderTab.Text = "RLEDecoder";
             this.DecoderTab.UseVisualStyleBackColor = true;
@@ -4671,7 +4671,7 @@
             this.rleEncodingGroupBox.Controls.Add(this.rleEncodeOutputTextBox);
             this.rleEncodingGroupBox.Location = new System.Drawing.Point(3, 262);
             this.rleEncodingGroupBox.Name = "rleEncodingGroupBox";
-            this.rleEncodingGroupBox.Size = new System.Drawing.Size(587, 306);
+            this.rleEncodingGroupBox.Size = new System.Drawing.Size(908, 306);
             this.rleEncodingGroupBox.TabIndex = 6;
             this.rleEncodingGroupBox.TabStop = false;
             this.rleEncodingGroupBox.Text = "QUEST TEXT ENCODING";
@@ -4682,7 +4682,7 @@
             this.rleEncodeInputTextBox.Multiline = true;
             this.rleEncodeInputTextBox.Name = "rleEncodeInputTextBox";
             this.rleEncodeInputTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.rleEncodeInputTextBox.Size = new System.Drawing.Size(575, 108);
+            this.rleEncodeInputTextBox.Size = new System.Drawing.Size(896, 108);
             this.rleEncodeInputTextBox.TabIndex = 8;
             // 
             // rleEncodeButton
@@ -4729,7 +4729,7 @@
             this.rleEncodeOutputTextBox.Multiline = true;
             this.rleEncodeOutputTextBox.Name = "rleEncodeOutputTextBox";
             this.rleEncodeOutputTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.rleEncodeOutputTextBox.Size = new System.Drawing.Size(575, 108);
+            this.rleEncodeOutputTextBox.Size = new System.Drawing.Size(897, 108);
             this.rleEncodeOutputTextBox.TabIndex = 1;
             // 
             // rleDecompGroupBox
@@ -4744,7 +4744,7 @@
             this.rleDecompGroupBox.Controls.Add(this.rleDecInputTextBox);
             this.rleDecompGroupBox.Location = new System.Drawing.Point(3, 26);
             this.rleDecompGroupBox.Name = "rleDecompGroupBox";
-            this.rleDecompGroupBox.Size = new System.Drawing.Size(587, 229);
+            this.rleDecompGroupBox.Size = new System.Drawing.Size(908, 229);
             this.rleDecompGroupBox.TabIndex = 4;
             this.rleDecompGroupBox.TabStop = false;
             this.rleDecompGroupBox.Text = "RLE DECOMPRESSION";
@@ -4764,7 +4764,7 @@
             this.rleIntTextBox.Location = new System.Drawing.Point(6, 73);
             this.rleIntTextBox.Name = "rleIntTextBox";
             this.rleIntTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.rleIntTextBox.Size = new System.Drawing.Size(575, 20);
+            this.rleIntTextBox.Size = new System.Drawing.Size(896, 20);
             this.rleIntTextBox.TabIndex = 6;
             // 
             // rleDeinterleaveButton
@@ -4811,7 +4811,7 @@
             this.rleDecOutputTextBox.Multiline = true;
             this.rleDecOutputTextBox.Name = "rleDecOutputTextBox";
             this.rleDecOutputTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.rleDecOutputTextBox.Size = new System.Drawing.Size(575, 80);
+            this.rleDecOutputTextBox.Size = new System.Drawing.Size(897, 80);
             this.rleDecOutputTextBox.TabIndex = 1;
             // 
             // rleDecInputTextBox
@@ -4819,7 +4819,7 @@
             this.rleDecInputTextBox.Location = new System.Drawing.Point(6, 38);
             this.rleDecInputTextBox.Name = "rleDecInputTextBox";
             this.rleDecInputTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.rleDecInputTextBox.Size = new System.Drawing.Size(575, 20);
+            this.rleDecInputTextBox.Size = new System.Drawing.Size(896, 20);
             this.rleDecInputTextBox.TabIndex = 0;
             // 
             // HelpTab
@@ -4828,7 +4828,7 @@
             this.HelpTab.Controls.Add(this.hlpTitleLable);
             this.HelpTab.Location = new System.Drawing.Point(4, 5);
             this.HelpTab.Name = "HelpTab";
-            this.HelpTab.Size = new System.Drawing.Size(596, 581);
+            this.HelpTab.Size = new System.Drawing.Size(914, 569);
             this.HelpTab.TabIndex = 5;
             this.HelpTab.Text = "HELP";
             this.HelpTab.UseVisualStyleBackColor = true;
@@ -4839,7 +4839,7 @@
             this.hlpHelpText.Location = new System.Drawing.Point(21, 41);
             this.hlpHelpText.Name = "hlpHelpText";
             this.hlpHelpText.ReadOnly = true;
-            this.hlpHelpText.Size = new System.Drawing.Size(552, 506);
+            this.hlpHelpText.Size = new System.Drawing.Size(872, 506);
             this.hlpHelpText.TabIndex = 20;
             this.hlpHelpText.Text = resources.GetString("hlpHelpText.Text");
             this.hlpHelpText.LinkClicked += new System.Windows.Forms.LinkClickedEventHandler(this.hlpHelpText_LinkClicked);
@@ -4860,18 +4860,6 @@
             this.rndToolTip.AutoPopDelay = 30000;
             this.rndToolTip.InitialDelay = 500;
             this.rndToolTip.ReshowDelay = 100;
-            // 
-            // helpLabel
-            // 
-            this.helpLabel.AutoSize = true;
-            this.helpLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
-            this.helpLabel.Location = new System.Drawing.Point(594, 1);
-            this.helpLabel.Name = "helpLabel";
-            this.helpLabel.Size = new System.Drawing.Size(25, 26);
-            this.helpLabel.TabIndex = 19;
-            this.helpLabel.Text = "?";
-            this.rndToolTip.SetToolTip(this.helpLabel, "Every function and option has a mouse-over tooltip \r\n(usually on the text label) " +
-        "that explains what it does \r\nand what all related options do.");
             // 
             // mainMenu1
             // 
@@ -4976,19 +4964,146 @@
             this.menuItemRLE.Text = "RLE/Quest String Converter";
             this.menuItemRLE.Click += new System.EventHandler(this.menuItemRLE_Click);
             // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.rndEncounterTrackBar);
+            this.panel2.Controls.Add(this.rndEncounterLabel);
+            this.panel2.Controls.Add(this.rndEncounterValue);
+            this.panel2.Controls.Add(this.rndEncounterLabel2);
+            this.panel2.Location = new System.Drawing.Point(6, 208);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(278, 54);
+            this.panel2.TabIndex = 51;
+            // 
+            // panel3
+            // 
+            this.panel3.Controls.Add(this.rndEXPBoostTrackBar);
+            this.panel3.Controls.Add(this.rndEXPBoostLabel);
+            this.panel3.Controls.Add(this.rndEXPBoostValue);
+            this.panel3.Location = new System.Drawing.Point(6, 268);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(278, 52);
+            this.panel3.TabIndex = 52;
+            // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.rndHitMPLabel);
+            this.panel4.Controls.Add(this.rndHitMPValue);
+            this.panel4.Controls.Add(this.rndHitMPTrackBar);
+            this.panel4.Location = new System.Drawing.Point(3, 293);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(275, 52);
+            this.panel4.TabIndex = 45;
+            // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.Controls.Add(this.panel9);
+            this.flowLayoutPanel1.Controls.Add(this.panel8);
+            this.flowLayoutPanel1.Controls.Add(this.panel5);
+            this.flowLayoutPanel1.Controls.Add(this.panel6);
+            this.flowLayoutPanel1.Controls.Add(this.panel7);
+            this.flowLayoutPanel1.Controls.Add(this.panel4);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(6, 17);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(278, 469);
+            this.flowLayoutPanel1.TabIndex = 29;
+            // 
+            // panel5
+            // 
+            this.panel5.Controls.Add(this.rndAgiTrackBar);
+            this.panel5.Controls.Add(this.rndStartAgiValue);
+            this.panel5.Controls.Add(this.rndStartAgiLabel);
+            this.panel5.Location = new System.Drawing.Point(3, 119);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(275, 52);
+            this.panel5.TabIndex = 41;
+            // 
+            // panel6
+            // 
+            this.panel6.Controls.Add(this.rndDefTrackBar);
+            this.panel6.Controls.Add(this.rndStartDefLabel);
+            this.panel6.Controls.Add(this.rndStartDefValue);
+            this.panel6.Location = new System.Drawing.Point(3, 177);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(275, 52);
+            this.panel6.TabIndex = 42;
+            // 
+            // panel7
+            // 
+            this.panel7.Controls.Add(this.rndMPRegainTrackBar);
+            this.panel7.Controls.Add(this.rndMPRegainLabel);
+            this.panel7.Controls.Add(this.rndMPRegainValue);
+            this.panel7.Location = new System.Drawing.Point(3, 235);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(275, 52);
+            this.panel7.TabIndex = 42;
+            // 
+            // panel8
+            // 
+            this.panel8.Controls.Add(this.rndMPTrackBar);
+            this.panel8.Controls.Add(this.rndStartMPLabel);
+            this.panel8.Controls.Add(this.rndStartMPValue);
+            this.panel8.Location = new System.Drawing.Point(3, 61);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(275, 52);
+            this.panel8.TabIndex = 42;
+            // 
+            // panel9
+            // 
+            this.panel9.Controls.Add(this.rndHPTrackBar);
+            this.panel9.Controls.Add(this.rndStartHPValue);
+            this.panel9.Controls.Add(this.rndStartHPLabel);
+            this.panel9.Location = new System.Drawing.Point(3, 3);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(275, 52);
+            this.panel9.TabIndex = 43;
+            // 
+            // rndRulesetsLabel
+            // 
+            this.rndRulesetsLabel.AutoSize = true;
+            this.rndRulesetsLabel.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.rndRulesetsLabel.Location = new System.Drawing.Point(6, 22);
+            this.rndRulesetsLabel.Name = "rndRulesetsLabel";
+            this.rndRulesetsLabel.Size = new System.Drawing.Size(264, 52);
+            this.rndRulesetsLabel.TabIndex = 35;
+            this.rndRulesetsLabel.Text = "Rulesets are preset collections of options, designed to \r\nbe fun on their own or " +
+    "a starting point for customizing.\r\nYou can (and should) enable more than one.\r\nR" +
+    "ead their tooltips for more info.";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.label1.Location = new System.Drawing.Point(3, 117);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(249, 26);
+            this.label1.TabIndex = 36;
+            this.label1.Text = "An unrandomized quality-of-life improvement patch, \r\nthat requires no knowledge o" +
+    "f the base game.";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.label2.Location = new System.Drawing.Point(3, 184);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(232, 26);
+            this.label2.TabIndex = 37;
+            this.label2.Text = "A progression randomizer that shuffles key items\r\naround, and randomizes many oth" +
+    "er details.";
+            // 
             // MerrowStandard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
-            this.ClientSize = new System.Drawing.Size(624, 601);
-            this.Controls.Add(this.helpLabel);
+            this.ClientSize = new System.Drawing.Size(944, 601);
             this.Controls.Add(this.tabsControl);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
-            this.MaximumSize = new System.Drawing.Size(800, 640);
+            this.MaximumSize = new System.Drawing.Size(960, 640);
             this.Menu = this.mainMenu1;
-            this.MinimumSize = new System.Drawing.Size(640, 640);
+            this.MinimumSize = new System.Drawing.Size(960, 640);
             this.Name = "MerrowStandard";
             this.Text = "MERROW";
             this.tabsControl.ResumeLayout(false);
@@ -5021,17 +5136,17 @@
             this.rndMonsterBox.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.rndEXPBoostTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndEncounterTrackBar)).EndInit();
-            this.rndRiskBackPanel.ResumeLayout(false);
             this.quaStatsBox.ResumeLayout(false);
-            this.quaStatsBox.PerformLayout();
-            this.groupBox3.ResumeLayout(false);
-            this.groupBox3.PerformLayout();
+            this.rndEnemyRandoBox.ResumeLayout(false);
+            this.rndEnemyRandoBox.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.rndHitMPTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndMPRegainTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndMPTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndHPTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndDefTrackBar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.rndAgiTrackBar)).EndInit();
+            this.rndRiskBox.ResumeLayout(false);
+            this.rndRiskBackPanel.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.rndProgressionBox.ResumeLayout(false);
@@ -5046,10 +5161,10 @@
             this.rndStaffViewPanel.PerformLayout();
             this.rndTextViewPanel.ResumeLayout(false);
             this.rndTextViewPanel.PerformLayout();
-            this.rndFunBox.ResumeLayout(false);
-            this.rndFunBox.PerformLayout();
             this.rndGraphicsBox.ResumeLayout(false);
             this.rndGraphicsBox.PerformLayout();
+            this.rndFunBox.ResumeLayout(false);
+            this.rndFunBox.PerformLayout();
             this.tabPage3.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -5084,8 +5199,24 @@
             this.rleDecompGroupBox.ResumeLayout(false);
             this.rleDecompGroupBox.PerformLayout();
             this.HelpTab.ResumeLayout(false);
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            this.flowLayoutPanel1.ResumeLayout(false);
+            this.panel5.ResumeLayout(false);
+            this.panel5.PerformLayout();
+            this.panel6.ResumeLayout(false);
+            this.panel6.PerformLayout();
+            this.panel7.ResumeLayout(false);
+            this.panel7.PerformLayout();
+            this.panel8.ResumeLayout(false);
+            this.panel8.PerformLayout();
+            this.panel9.ResumeLayout(false);
+            this.panel9.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -5101,7 +5232,6 @@
         private System.Windows.Forms.Button expGenerateButton;
         private System.Windows.Forms.TextBox expFilenameTextBox;
         private System.Windows.Forms.TextBox expSeedTextBox;
-        private System.Windows.Forms.PictureBox logoBox;
         private System.Windows.Forms.TabControl tabsControl;
         private System.Windows.Forms.TabPage CreditsTab;
         private System.Windows.Forms.TabPage RandomizerTab;
@@ -5248,7 +5378,6 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.TextBox rndShortcodeText;
         private System.Windows.Forms.Label rndShortcodeLabel;
-        private System.Windows.Forms.ComboBox rndPresetDropdown;
         private System.Windows.Forms.Label helpLabel;
         private System.Windows.Forms.TabPage ReferenceTab;
         private System.Windows.Forms.TabControl refTabControl;
@@ -5263,12 +5392,6 @@
         private System.Windows.Forms.TabPage refHintedTab;
         private System.Windows.Forms.DataGridView hintedDataGridView;
         private System.Windows.Forms.CheckBox rndBossElementToggle;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column1;
-        private System.Windows.Forms.DataGridViewImageColumn Column2;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column5;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column11;
         private System.Windows.Forms.TabPage refHPTab;
         private System.Windows.Forms.DataGridView hpmpDataGridView;
         private System.Windows.Forms.TabPage refAGITab;
@@ -5308,8 +5431,6 @@
         private System.Windows.Forms.Label rndHitMPLabel;
         private System.Windows.Forms.CheckBox rndUnlockDoorsToggle;
         private System.Windows.Forms.CheckBox rndLevel2Toggle;
-        private System.Windows.Forms.Button rndPresetApplyButton;
-        private System.Windows.Forms.Label rndPresetLabel;
         private System.Windows.Forms.GroupBox rndOverrideBox;
         private System.Windows.Forms.CheckBox rndLostKeysToggle;
         private System.Windows.Forms.ComboBox rndLostKeysDropdown;
@@ -5368,7 +5489,6 @@
         private System.Windows.Forms.TrackBar rndEncounterTrackBar;
         private System.Windows.Forms.Label rndEncounterValue;
         private System.Windows.Forms.Label rndEncounterLabel;
-        private System.Windows.Forms.CheckBox rndCombatExpToggle;
         private System.Windows.Forms.Label rndEXPBoostValue;
         private System.Windows.Forms.TrackBar rndEXPBoostTrackBar;
         private System.Windows.Forms.Label rndEXPBoostLabel;
@@ -5399,7 +5519,7 @@
         private System.Windows.Forms.Label rleDecodeInputLabel;
         private System.Windows.Forms.TextBox rleEncodeOutputTextBox;
         private System.Windows.Forms.CheckBox rndBubbleToggle;
-        private System.Windows.Forms.GroupBox groupBox3;
+        private System.Windows.Forms.GroupBox rndEnemyRandoBox;
         private System.Windows.Forms.CheckBox checkBoxShuffleEnemyCompositions;
         private System.Windows.Forms.CheckBox checkBoxShuffleEnemyTables;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn6;
@@ -5410,7 +5530,6 @@
         private System.Windows.Forms.CheckBox rndMammonDoorToggle;
         private System.Windows.Forms.CheckBox rndBossMpToggle;
         private System.Windows.Forms.CheckBox rndImprovedBuffs;
-        private System.Windows.Forms.CheckBox rndBossesLoseStatusImmunity;
         private System.Windows.Forms.CheckBox rndLongerStatusBuffs;
         private System.Windows.Forms.Panel rndShawlViewPanel;
         private System.Windows.Forms.TextBox rndShawlViewTextbox;
@@ -5419,6 +5538,29 @@
         private System.Windows.Forms.CheckBox rndShawlPaletteToggle;
         private System.Windows.Forms.ComboBox rndSpecialThemeOptions;
         private System.Windows.Forms.CheckBox rndSpecialThemeOverride;
+        private System.Windows.Forms.PictureBox logoBox;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column1;
+        private System.Windows.Forms.DataGridViewImageColumn Column2;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column5;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column11;
+        private System.Windows.Forms.CheckBox rndBossesLoseStatusImmunity;
+        private System.Windows.Forms.CheckBox rndCombatExpToggle;
+        private System.Windows.Forms.GroupBox rndRiskBox;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+        private System.Windows.Forms.Panel panel9;
+        private System.Windows.Forms.Panel panel8;
+        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.Panel panel6;
+        private System.Windows.Forms.Panel panel7;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label rndRulesetsLabel;
+        private System.Windows.Forms.Label label2;
     }
 }
 
